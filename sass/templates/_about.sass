@@ -1,0 +1,131 @@
+@use '../abstract/vartiables' as var
+
+.about
+    padding: 50px 20px
+    position: relative
+
+    &__leaf
+        position: absolute
+        top: 0
+        right: 50px
+        z-index: 1
+        width: 60px
+
+    &__title
+        text-align: left
+        margin-bottom: 45px
+
+    &__text
+        font-family: var.$font-roboto
+        font-weight: 400
+        font-size: 15px
+        line-height: 120%
+        color: var.$color-black
+        margin-bottom: 30px
+
+    &__items
+        display: flex
+        flex-wrap: wrap
+        gap: 20px 40px
+
+    &__item
+        display: flex
+        flex-direction: column
+        position: relative
+        width: 140px
+
+        &-leafs
+            width: 100px
+            position: absolute
+            left: -10px
+            top: -15px
+            z-index: 1
+            display: flex
+
+        &-title
+            position: relative
+            z-index: 2
+            font-family: var.$font-roboto
+            font-weight: 700
+            font-size: 30px
+            line-height: 120%
+            color: var.$color-green2
+            margin-bottom: 10px
+
+        &-text
+            position: relative
+            z-index: 2
+            font-family: var.$font-roboto
+            font-weight: 400
+            font-size: 15px
+            line-height: 120%
+            color: var.$color-black
+
+    &__button
+        &--desktop
+            display: none
+
+    &__row
+        display: flex
+        flex-direction: column
+        gap: 30px
+
+    &__imgs
+        display: flex
+        flex-direction: column
+        gap: 30px
+
+        &-box
+            display: flex
+            flex-direction: column
+            gap: 8px
+
+        &-main
+            width: 100%
+            aspect-ratio: 1.6
+            overflow: hidden
+            display: flex
+            align-items: center
+            justify-content: center
+            border-radius: 5px
+            box-shadow: var.$box-shadow
+
+            img
+                width: 100%
+                height: 100%
+                object-fit: cover
+
+        &-slider
+            width: 100%
+
+            &-window
+                overflow: hidden
+                width: 100%
+
+            &-button
+                background: none
+                border: 2px solid transparent
+                cursor: pointer
+                overflow: hidden
+                display: flex
+                align-items: center
+                justify-content: center
+                aspect-ratio: 1.2
+                border-radius: 5px
+                height: auto
+                box-sizing: border-box
+                opacity: 0.5
+
+                &--active
+                    border-color: var.$color-orange
+                    opacity: 1
+
+                img
+                    width: 100%
+                    height: 100%
+                    object-fit: cover
+                    pointer-events: none
+
+    &__button
+        max-width: 340px
+        margin: 0 auto

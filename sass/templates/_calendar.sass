@@ -1,0 +1,221 @@
+@use '../abstract/vartiables' as var
+
+.calendar
+    padding: 50px 20px 30px
+
+    &__title
+        margin-bottom: 15px
+
+    &__text
+        font-family: var.$font-roboto
+        font-size: 16px
+        line-height: 120%
+        margin-bottom: 35px
+        text-align: center
+
+    &__buttons
+        display: flex
+        justify-content: center
+        position: relative
+        max-width: max-content
+        margin: 0 auto
+
+        &::before
+            content: ''
+            position: absolute
+            top: 64px
+            left: 0
+            width: 100%
+            height: 1px
+            background: var.$color-green2
+            z-index: 1
+
+    &__button
+        background: none
+        border: none
+        cursor: pointer
+        display: flex
+        flex-direction: column
+        align-items: center
+        position: relative
+        z-index: 2
+
+        &--active
+            .calendar__button
+                &-img
+                    opacity: 1
+
+                &-marker
+                    border: 2px solid var.$color-green
+                    width: 18px
+                    height: 18px
+
+                    &-dot
+                        background: var.$color-green
+                        width: 10px
+                        height: 10px
+
+                &-text
+                    color: var.$color-green2
+                    font-weight: 700
+
+                &-scale
+                    background: var.$color-green7
+
+
+        &-img
+            display: flex
+            justify-content: center
+            align-items: center
+            width: 36px
+            height: 40px
+            opacity: 0.5
+            margin-bottom: 15px
+
+            img
+                width: 100%
+                height: 100%
+                object-fit: contain
+
+        &-marker-box
+            display: flex
+            align-items: center
+            justify-content: center
+            width: 18px
+            height: 18px
+            margin-bottom: 10px
+
+        &-marker
+            display: flex
+            align-items: center
+            justify-content: center
+            width: 14px
+            height: 14px
+            border-radius: 50%
+            border: 1px solid var.$color-green2
+
+            &-dot
+                width: 8px
+                height: 8px
+                border-radius: 50%
+                background: var.$color-green2
+
+        &-text
+            font-family: var.$font-roboto
+            font-size: 11px
+            line-height: 120%
+            color: var.$color-black
+            font-weight: 400
+            text-transform: uppercase
+            margin-bottom: 12px
+
+        &-scale
+            display: flex
+            height: 12px
+
+        &:not(:first-child)
+            .calendar__button-month:first-child
+                padding-left: 6px
+
+        &-month
+            display: flex
+            gap: 6px
+            align-items: flex-end
+
+            &:not(:first-child)
+                padding-left: 6px
+
+            &--active
+                background: var.$color-green
+
+        &-line
+            height: 8px
+            width: 1px
+            border-radius: 2px
+            background: var.$color-green2
+
+            &--large
+                height: 12px
+
+            &--medium
+                height: 10px
+
+    &__cards
+        &--spring
+            .calendar__card-list
+                ::marker
+                    color: var.$color-green
+
+        &--summer
+            .calendar__card-list
+                ::marker
+                    color: var.$color-red
+
+        &--autumn
+            .calendar__card-list
+                ::marker
+                    color: var.$color-orange
+
+        &-window
+            overflow: hidden
+            width: 100%
+            padding: 45px 0 20px
+
+        &-field
+            display: flex
+
+    &__card
+        width: 100%
+        height: auto
+        border: 1px solid var.$color-green6
+        border-radius: 5px
+        box-shadow: var.$box-shadow
+        background: var.$color-green8
+        position: relative
+        overflow: hidden
+        padding: 30px 20px
+
+        &-link
+            display: flex
+            align-items: center
+            gap: 10px
+            font-family: var.$font-roboto
+            font-size: 15px
+            line-height: 120%
+            color: var.$color-green2
+            font-weight: 400
+            text-decoration: none
+            opacity: 0.8
+            max-width: max-content
+
+        &-list
+            display: flex
+            flex-direction: column
+            gap: 5px
+            padding-left: 18px
+            margin-bottom: 15px
+            position: relative
+            z-index: 2
+
+        &-item
+            font-family: var.$font-roboto
+            font-size: 15px
+            line-height: 120%
+            color: var.$color-black
+            font-weight: 400
+
+        &-title
+            font-family: var.$font-roboto
+            font-size: 15px
+            line-height: 120%
+            color: var.$color-black
+            font-weight: 700
+            margin-bottom: 10px
+            text-transform: uppercase
+
+        &-img
+            position: absolute
+            bottom: 0
+            right: 0
+            width: 115px
+            z-index: 1

@@ -1,0 +1,159 @@
+@use '../abstract/vartiables' as var
+
+.services
+    background: var.$color-white
+    padding: 50px 20px
+
+    &__title
+        margin-bottom: 15px
+
+    &__text
+        font-size: 18px
+        line-height: 120%
+        font-weight: 400
+        color: var.$color-black
+        text-align: center
+        margin: 0 auto 45px
+        max-width: 540px
+
+    &__row
+        display: flex
+        flex-direction: column
+        align-items: center
+        gap: 20px
+        max-width: 700px
+        margin: 0 auto
+
+    &__card
+        display: flex
+        flex-direction: column
+        gap: 15px
+        width: 100%
+        max-width: 340px
+        cursor: pointer
+
+        &-content
+            box-shadow: var.$box-shadow
+            background: var.$color-blue
+            position: relative
+            padding: 30px 20px
+            border-radius: 5px
+            overflow: hidden
+            min-height: 360px
+
+        &-title
+            font-size: 15px
+            line-height: 120%
+            text-transform: uppercase
+            font-family: var.$font-roboto
+            font-weight: 700
+            margin-bottom: 10px
+            position: relative
+            z-index: 2
+            max-width: 250px
+
+            &--small
+                max-width: 150px
+
+        &-text
+            font-size: 15px
+            line-height: 120%
+            font-weight: 400
+            color: var.$color-black
+            position: relative
+            z-index: 2
+            max-width: 250px
+
+            &--small
+                max-width: 150px
+
+        &-link
+            position: absolute
+            top: 30px
+            right: 20px
+            width: 30px
+            height: 30px
+            background: var.$color-green
+            border-radius: 50%
+            display: flex
+            justify-content: center
+            align-items: center
+            border: 1px solid var.$color-white
+            z-index: 2
+
+            img
+                width: 10px
+
+        &-video
+            position: absolute
+            z-index: 1
+            min-width: 100%
+            left: 0
+            bottom: 0
+            height: auto
+
+            &--cover
+                height: 100%
+                object-fit: cover
+
+            &--small
+                width: auto
+                max-height: 210px
+                left: 50%
+                transform: translateX(-50%)
+
+            &--big
+                height: 210px
+                object-fit: cover
+
+        &--last
+            .services__card
+                &-content
+                    padding: 0
+                    display: flex
+                    flex-direction: column
+                    background: var.$color-green2
+
+                &-video-box
+                    flex-grow: 1
+                    width: 100%
+                    position: relative
+
+                    img
+                        position: absolute
+                        left: 0
+                        bottom: 0
+                        width: 100%
+                        pointer-events: none
+
+                    video
+                        position: absolute
+                        left: 0
+                        top: 0
+                        bottom: auto
+                        width: 100%
+                        height: 100%
+                        object-fit: cover
+
+                &-title
+                    color: var.$color-white
+                    display: block
+                    max-width: max-content
+
+                &-text
+                    color: var.$color-white
+                    margin-bottom: 18px
+
+                &-box
+                    position: relative
+                    padding: 20px
+
+                    &::before
+                        content: ''
+                        position: absolute
+                        top: 0
+                        left: 0
+                        width: 100%
+                        height: 100%
+                        background: var.$color-green
+                        opacity: 0.3

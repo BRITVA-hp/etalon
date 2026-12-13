@@ -1,0 +1,339 @@
+@use '../../abstract/vartiables' as var
+    
+.page-catalog
+    padding: 50px 10px
+
+    &__sort
+        position: relative
+        width: 100%
+        margin-bottom: 40px
+
+        &--open
+            .page-catalog__sort-content
+                display: block
+
+            .page-catalog__sort-button-icon
+                transform: rotate(180deg)
+
+        &-button
+            box-shadow: 1px 1px 2px 0px #AAAACC80 inset
+            color: var.$color-gray3
+            font-family: var.$font-roboto
+            font-weight: 400
+            font-style: Italic
+            font-size: 15px
+            line-height: 120%
+            width: 100%
+            display: flex
+            justify-content: space-between
+            align-items: center
+            cursor: pointer
+            background: var.$color-blue
+            border: none
+            border-radius: 5px
+            padding: 16px 10px
+
+            &-icon
+                display: flex
+                align-items: center
+                justify-content: center
+                transition: transform 0.3s
+
+            &-text
+                font-style: italic
+
+        &-content
+            display: none
+            position: absolute
+            top: calc(100% + 5px)
+            left: 0
+            width: 100%
+            z-index: 5
+            box-shadow: var.$box-shadow
+            background: var.$color-blue
+            border: 1px solid var.$color-green5
+            border-radius: 5px
+            overflow: hidden
+
+        &-item
+            width: 100%
+            padding: 16px 10px
+            display: flex
+            background: none
+            border: none
+            border-bottom: 1px solid var.$color-green5
+            color: var.$color-gray3
+            font-family: var.$font-roboto
+            font-weight: 400
+            font-size: 15px
+            line-height: 120%
+            cursor: pointer
+            text-align: left
+
+            &:last-child
+                border-bottom: none
+
+            &:hover
+                background: var.$color-green5
+
+            &--active
+                background: var.$color-green5
+
+    &__leaf
+        display: none
+
+    &__branch
+        display: none
+
+    &__content
+        background: var.$color-white
+        border-radius: 5px
+        padding: 45px 10px
+        box-shadow: var.$box-shadow
+
+        &-title
+            margin-bottom: 40px
+
+        &-more
+            display: flex
+            gap: 10px
+            align-items: center
+            font-family: var.$font-roboto
+            font-weight: 400
+            font-size: 15px
+            line-height: 120%
+            border: none
+            background: none
+            max-width: max-content
+            margin: 0 auto
+            cursor: pointer
+
+    &__items
+        display: grid
+        grid-template-columns: repeat(2, 1fr)
+        gap: 10px
+        margin-bottom: 45px
+
+    &__card
+        width: auto
+        min-width: 0
+        border-radius: 5px
+        overflow: hidden
+        box-shadow: var.$box-shadow
+
+        .catalog__slider-card
+            &-leafs
+                width: 50px
+                right: 10px
+
+            &-row
+                align-items: flex-start
+
+            &-link
+                width: 25px
+                min-width: 25px
+                height: 25px
+
+                img
+                    width: 8px
+
+            &-img
+                height: auto
+                aspect-ratio: 1.3
+                position: relative
+
+                img
+                    position: absolute
+                    top: 0
+                    left: 0
+                    width: 100%
+                    height: 100%
+                    object-fit: contain
+
+    &__catalog
+        padding: 0 10px
+
+        &-title
+            font-family: var.$font-roboto
+            font-weight: 700
+            font-size: 30px
+            line-height: 120%
+            text-align: center
+            margin-bottom: 45px
+
+        &-banners
+            &-window
+                width: 100%
+                overflow: hidden
+
+            &-field
+                display: flex
+
+        &-banner
+            border-radius: 5px
+            overflow: hidden
+            position: relative
+            display: flex
+            align-items: center
+            justify-content: center
+            width: 165px
+            height: 170px
+            flex-shrink: 0
+            border: 1px solid var.$color-white
+
+            &>img
+                width: 100%
+                height: 100%
+                object-fit: cover
+                position: absolute
+                top: 0
+                left: 0
+                z-index: 1
+
+            &-content
+                padding: 20px 10px
+                width: 100%
+                height: 100%
+                position: relative
+                z-index: 2
+                display: flex
+                flex-direction: column
+                justify-content: space-between
+                align-items: flex-start
+
+            &-link
+                width: 25px
+                height: 25px
+                border-radius: 50%
+                background: var.$color-green
+                border: 1px solid var.$color-white
+                box-shadow: var.$box-shadow
+                display: flex
+                justify-content: center
+                align-items: center
+                align-self: flex-end
+
+                img
+                    width: 8px
+
+            &-title
+                font-family: var.$font-roboto
+                font-weight: 700
+                font-size: 13px
+                line-height: 120%
+                color: var.$color-white
+                text-transform: uppercase
+
+    &__categories
+        &-window
+            width: 100%
+            overflow: hidden
+            padding: 30px 0 15px
+
+        &-field
+            display: flex
+
+        &-item
+            display: flex
+            flex-direction: column
+            width: auto
+            min-width: 83px
+            flex-shrink: 0
+            height: auto
+
+            &--active
+                .page-catalog__categories-item-button
+                    background: var.$color-green5
+
+                    &-text
+                        font-weight: 700
+
+                    &-img
+                        background: var.$color-white
+
+                    &-arrow img
+                        transform: rotateX(180deg)
+
+            &-content
+                height: 0
+                overflow: hidden
+
+            &-button
+                background: var.$color-white
+                border-radius: 5px
+                padding: 10px 12px
+                min-height: 100px
+                box-shadow: var.$box-shadow
+                border: 1px solid var.$color-white
+                display: flex
+                cursor: pointer
+                width: 100%
+                height: 100%
+                min-width: min-content
+                max-width: 100px
+
+                &-arrow
+                    display: none
+                    align-items: center
+                    justify-content: center
+                    flex-shrink: 0
+
+                    img
+                        width: 12px
+                        transition: transform 0.3s
+
+                &-img
+                    display: flex
+                    align-items: center
+                    justify-content: center
+                    background: var.$color-blue
+                    width: 35px
+                    height: 35px
+                    min-width: 35px
+                    border-radius: 50%
+
+                    img
+                        width: 28px
+
+                &-text
+                    font-family: var.$font-roboto
+                    font-weight: 400
+                    font-size: 12px
+                    line-height: 120%
+                    color: var.$color-black
+
+                &-box
+                    display: flex
+                    flex-direction: column
+                    align-items: center
+                    gap: 7px
+                    width: 100%
+
+        &-types
+            &-window
+                width: 100%
+                overflow: hidden
+                padding: 15px 0 30px
+
+            &-field
+                display: flex
+
+            &-item
+                font-family: var.$font-roboto
+                font-weight: 400
+                font-size: 11px
+                border-radius: 17px
+                border: 1px solid var.$color-green5
+                padding: 10px 15px
+                box-shadow: var.$box-shadow
+                cursor: pointer
+                background: var.$color-white
+                text-transform: uppercase
+                width: auto
+                flex-shrink: 0
+                white-space: nowrap
+
+                &--active
+                    background: var.$color-blue
+                    font-weight: 700
+                    text-decoration: underline

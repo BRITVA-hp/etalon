@@ -1,0 +1,98 @@
+@use '../abstract/vartiables' as var
+    
+.info
+    padding: 50px 20px
+    background: var.$color-white
+
+    &__row
+        display: flex
+        flex-direction: column
+        gap: 20px
+
+    &__card
+        padding: 20px
+        border-radius: 6px
+        background: var.$color-white
+        width: 100%
+        min-height: 180px
+        display: flex
+        align-items: center
+        position: relative
+        overflow: hidden
+        box-shadow: 0 16px 32px -8px rgba(26, 46, 26, 0.25)
+
+        &-play
+            position: absolute
+            right: 40px
+            top: 50%
+            transform: translateY(-50%)
+            width: 90px
+            height: 90px
+            display: flex
+            z-index: 2
+            opacity: 0.4
+
+            img
+                width: 100%
+                height: 100%
+                object-fit: contain
+
+        &-title
+            font-family: var.$font-roboto
+            font-weight: 700
+            font-size: 15px
+            line-height: 120%
+            color: var.$color-black
+            text-transform: uppercase
+            margin-bottom: 7px
+
+        &-text
+            font-family: var.$font-roboto
+            font-weight: 400
+            font-size: 15px
+            line-height: 120%
+            color: var.$color-black
+            margin-bottom: 12px
+
+        &-button
+            min-height: 30px
+
+            &:not(:has(.button__icon)) .button__content
+                padding: 0 10px
+
+            .button
+                &__content
+                    gap: 5px
+
+                    img
+                        width: 25px
+
+                &__text
+                    font-size: 11px
+
+        &-bg
+            position: absolute
+            left: 0
+            top: 0
+            width: 100%
+            height: 100%
+            z-index: 1
+            object-fit: cover
+
+        &-img
+            display: flex
+            position: absolute
+            bottom: 0
+            right: 0
+            height: 100%
+            width: 160px
+            align-items: flex-end
+            z-index: 2
+
+            img
+                object-fit: contain
+
+        &-box
+            width: calc(100% - 140px)
+            position: relative
+            z-index: 2

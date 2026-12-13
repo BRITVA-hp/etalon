@@ -1,0 +1,141 @@
+@use '../abstract/vartiables' as var
+    
+.reviews
+    padding: 50px 20px
+    background: var.$color-white
+
+    &__box
+        width: 100%
+
+    &__title
+        margin-bottom: 15px
+
+    &__text
+        font-family: var.$font-roboto
+        font-weight: 400
+        font-size: 18px
+        line-height: 120%
+        text-align: center
+        margin-bottom: 45px
+
+    &__link
+        display: flex
+        justify-content: flex-end
+        align-items: center
+        max-width: max-content
+        gap: 10px
+        font-family: var.$font-roboto
+        font-weight: 700
+        font-size: 15px
+        line-height: 120%
+        margin-left: auto
+        text-decoration: none
+        color: var.$color-green2
+
+        img
+            width: 25px
+
+    &__slider
+        &-arrow
+            display: none
+
+        &-window
+            overflow: hidden
+            padding: 25px 0 20px
+
+        &-pagination
+            display: flex
+            justify-content: center
+            align-items: center
+            gap: 10px
+
+            &-button
+                width: 10px
+                height: 10px
+                background: var.$color-green5
+                border-radius: 3px
+                border: none
+                box-shadow: var.$box-shadow
+
+                &--active
+                    background: var.$color-green
+
+        &-card
+            display: flex
+            flex-direction: column
+            border: 1px solid var.$color-green5
+            box-shadow: var.$box-shadow
+            border-radius: 5px
+            overflow: hidden
+            background: var.$color-blue
+
+            &-img
+                width: 100%
+                height: 290px
+
+                img
+                    width: 100%
+                    height: 100%
+                    object-fit: cover
+
+            &-content
+                padding: 20px
+
+            &-top
+                display: flex
+                align-items: center
+                gap: 15px
+                margin-bottom: 10px
+
+            &-avatar
+                width: 45px
+                height: 45px
+                border-radius: 50%
+                overflow: hidden
+                display: flex
+                align-items: center
+                justify-content: center
+                background: var.$color-green
+                border: 1px solid var.$color-white
+
+                img:not(.reviews__slider-card-avatar-default)
+                    width: 100%
+                    height: 100%
+                    object-fit: cover
+
+            &-name
+                font-family: var.$font-roboto
+                font-weight: 700
+                font-size: 15px
+                line-height: 120%
+                color: var.$color-black
+
+            &-info
+                display: flex
+                align-items: center
+                gap: 15px
+                margin-bottom: 10px
+
+            &-rate
+                display: flex
+                align-items: center
+                gap: 5px
+
+                img
+                    width: 16px
+
+            &-date
+                font-family: var.$font-roboto
+                font-weight: 400
+                font-size: 15px
+                line-height: 120%
+                color: var.$color-black
+
+            &-text
+                font-family: var.$font-roboto
+                font-weight: 400
+                font-size: 15px
+                line-height: 120%
+                color: var.$color-black
+
+                

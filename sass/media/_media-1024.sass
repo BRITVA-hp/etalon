@@ -1,0 +1,146 @@
+@use '../abstract/vartiables' as var
+@use '../abstract/mixins' as mixin
+
+@media screen and (min-width: 1024px)
+  // settings
+
+  .container
+    max-width: 940px
+
+  .section
+    &__title
+      font-size: 34px
+
+  .input
+    height: 55px
+    font-size: 16px
+    padding: 0 20px
+
+  .textarea
+    padding: 13px 20px
+    height: 100px
+
+  .politics
+    &__text
+      font-size: 14px
+
+    &__ok
+      min-width: 20px
+      width: 20px
+      height: 20px
+
+      &::before
+        width: 100%
+
+  .button
+    font-size: 16px
+  // settings
+
+  // common
+  .breadcrumbs
+    font-size: 16px
+  // common
+
+  .page-catalog
+    &__items
+      grid-template-columns: repeat(3, 1fr)
+
+  .faq
+    &__title
+      text-align: left
+
+    &__leaf
+      bottom: auto
+      top: 50px
+      left: calc(50% + 200px)
+
+    &__row
+      flex-direction: row
+      align-items: flex-end
+
+    &__img
+      width: 270px
+      min-width: 270px
+      max-width: none
+      margin-bottom: -50px
+
+  .feature
+    &__tree
+      left: -10px
+
+    &__button-box
+      margin: 0
+
+    &__card
+      flex-direction: row
+      align-items: flex-end
+      padding: 0 0 0 40px
+
+      &-content
+        padding: 40px 0
+
+      &-img
+        min-width: 340px
+
+  .reviews
+    &__box
+      width: calc(100% - 130px)
+
+    &__slider
+      &-wrap
+        gap: 20px
+
+      &-card
+        flex-direction: row-reverse
+        align-items: stretch
+
+        &-img
+          width: 350px
+          min-width: 350px
+          height: auto
+
+  .services
+    &__row
+      display: grid
+      grid-template-columns: auto auto
+
+    &__card
+      max-width: 100%
+
+  .support
+    &__title
+      max-width: 450px
+
+  .info
+    &__row
+      flex-direction: row
+      gap: 10px
+
+    &__card
+      &-img
+        width: 130px
+
+      &-box
+        width: calc(100% - 110px)
+
+  .main
+    &__box
+      &-block
+        max-width: 550px
+        padding: 0
+
+    &__slider
+      right: auto
+
+    &__cards
+      flex-direction: row
+      flex-wrap: wrap
+
+  .header
+    &__second
+      max-width: 980px
+      padding: 15px 20px
+
+    &__search
+      &-input
+        padding-left: 60px

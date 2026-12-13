@@ -1,0 +1,155 @@
+@use '../abstract/vartiables' as var
+  
+.footer
+    background: var.$color-white
+    padding: 50px 20px
+
+    &__row
+        display: flex
+        flex-direction: column
+        align-items: center
+        gap: 50px
+
+    &__box
+        display: flex
+        flex-direction: column
+        align-items: center
+        gap: 20px
+
+    &__text
+        font-family: var.$font-roboto
+        font-weight: 400
+        font-size: 15px
+        line-height: 120%
+        text-align: center
+        color: var.$color-black
+        max-width: 240px
+
+    &__nav
+        display: grid
+        grid-template-columns: repeat(3, 1fr)
+        gap: 16px
+
+    &__link
+        font-family: var.$font-roboto
+        font-weight: 400
+        font-size: 15px
+        line-height: 120%
+        text-align: center
+        color: var.$color-black
+        text-decoration: none
+        display: flex
+        justify-content: center
+
+        span
+            padding-bottom: 9px
+            position: relative
+
+            &::after
+                content: ''
+                position: absolute
+                bottom: 0
+                left: 0
+                width: 0
+                height: 2px
+                background: var.$color-green2
+
+        &--active
+            span
+                color: var.$color-green2
+                font-weight: 700
+
+                &::after
+                    width: 100%
+
+    &__contacts
+        &-title
+            font-family: var.$font-roboto
+            font-weight: 700
+            font-size: 18px
+            line-height: 120%
+            text-align: center
+            color: var.$color-black
+            margin-bottom: 30px
+
+        &-row
+            display: flex
+            flex-wrap: wrap
+            justify-content: center
+            gap: 25px 20px
+            max-width: 320px
+
+        &-item
+            display: flex
+            flex-direction: column
+            align-items: center
+            gap: 10px
+            text-decoration: none
+            color: var.$color-black
+            font-family: var.$font-roboto
+            font-weight: 400
+            font-size: 15px
+            line-height: 120%
+            width: 150px
+            text-align: center
+
+            img
+                width: 20px
+
+    &__schedule
+        &-title
+            font-family: var.$font-roboto
+            font-weight: 700
+            font-size: 18px
+            line-height: 120%
+            text-align: center
+            color: var.$color-black
+            margin-bottom: 30px
+
+        &-item
+            display: flex
+            flex-direction: column
+            align-items: center
+            gap: 10px
+            text-decoration: none
+            color: var.$color-black
+            font-family: var.$font-roboto
+            font-weight: 400
+            font-size: 15px
+            line-height: 120%
+            text-align: center
+            margin-bottom: 50px
+
+    &__socials
+        display: flex
+        justify-content: center
+        gap: 20px
+
+        &-item
+            width: 40px
+            height: 40px
+            display: flex
+            text-decoration: none
+
+    &__copyright
+        &-text
+            font-family: var.$font-roboto
+            font-weight: 400
+            font-size: 15px
+            line-height: 120%
+            text-align: center
+            color: var.$color-black
+            margin-bottom: 20px
+            display: flex
+            flex-direction: column
+
+        &-link
+            font-family: var.$font-roboto
+            font-weight: 400
+            font-size: 15px
+            line-height: 120%
+            text-align: center
+            color: var.$color-black
+            text-decoration: none
+            display: flex
+            max-width: max-content

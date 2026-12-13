@@ -1,0 +1,1123 @@
+@use '../abstract/vartiables' as var
+  
+@media screen and (min-width: 1440px)
+  // settings
+  .container
+    max-width: 1400px
+
+  .button
+    min-height: 60px
+    border-radius: 10px
+
+    &__content
+      img
+        width: 35px
+        min-width: 35px
+
+    &__text
+      font-size: 18px
+
+    &__icon
+      border-radius: 10px 0 0 10px
+
+      img
+        height: 35px
+
+  .section
+    &__title
+      font-size: 45px
+
+  .input, .select
+    height: 60px
+    font-size: 18px
+    padding: 0 20px
+
+  .textarea
+    height: 100px
+    padding: 13px 20px
+  // settings
+
+  //common
+  .logo
+    gap: 10px
+
+    &__img
+      img
+        max-width: 160px
+
+    &__box
+      &-img
+        img
+          max-width: 160px
+
+      &-text
+        font-size: 12px
+  //common
+
+  .breadcrumbs
+    padding: 50px 0
+
+  .page-catalog
+    padding: 70px 20px 100px
+    position: relative
+
+    &__sort
+      &-button
+        font-size: 18px
+        padding: 19px 20px
+        border-radius: 10px
+
+      &-content
+        border-radius: 10px
+
+      &-item
+        font-size: 18px
+        padding: 19px 20px
+
+    &__branch
+      display: block
+      position: absolute
+      top: -70px
+      right: 0
+
+    &__leaf
+      display: block
+      position: absolute
+      top: -60px
+      left: 50%
+
+    &__row
+      display: flex
+      align-items: flex-start
+      justify-content: space-between
+      gap: 60px
+
+    &__content
+      flex-grow: 1
+      border-radius: 10px
+      padding: 40px 40px 60px
+
+      &-more
+        font-size: 18px
+
+    &__catalog
+      display: flex
+      flex-direction: column
+      padding: 0
+      width: 380px
+
+      &-title
+        font-size: 24px
+        padding: 40px 20px 25px
+        border-radius: 10px 10px 0 0
+        text-align: left
+        margin: 0
+        background: var.$color-white
+        box-shadow: var.$box-shadow
+        order: 1
+
+      &-banners
+        order: 3
+        margin-top: 80px
+
+        &-field
+          flex-direction: column
+          gap: 20px
+
+      &-banner
+        width: 100%
+        height: 500px
+        border-radius: 10px
+
+        &-link
+          width: 45px
+          height: 45px
+
+          img
+            width: 15px
+
+        &-content
+          padding: 40px 20px
+
+        &-title
+          font-size: 26px
+          text-transform: none
+          max-width: 220px
+
+    &__categories
+      order: 2
+      border-radius: 0 0 10px 10px
+      overflow: hidden
+      box-shadow: var.$box-shadow
+
+      &-window
+        overflow: visible
+        padding: 0
+
+      &-field
+        flex-direction: column
+
+      &-item
+        width: 100%
+        min-width: 0
+        height: auto
+        background: var.$color-white
+        border-bottom: 1px solid var.$color-blue
+
+        &--active
+          .page-catalog__categories-item-button
+            position: relative
+
+            &::before
+              content: ''
+              position: absolute
+              top: 0
+              left: 0
+              width: 4px
+              height: 100%
+              background: var.$color-green
+
+        &-button
+          min-height: auto
+          align-items: center
+          justify-content: space-between
+          gap: 10px
+          padding: 15px 20px
+          max-width: none
+          border: none
+          border-radius: 0
+          transition: 0.3s
+          box-shadow: none
+
+          &:hover
+            background: var.$color-green5
+
+          &-img
+            width: 40px
+            min-width: 40px
+            height: 40px
+
+            img
+              width: 32px
+
+          &-box
+            flex-direction: row
+            align-items: center
+            width: auto
+            gap: 10px
+
+          &-arrow
+            display: flex
+            align-items: center
+            justify-content: center
+            width: 30px
+            height: 30px
+            min-width: 30px
+            border-radius: 50%
+            background: var.$color-green
+            border: 1px solid var.$color-white
+            box-shadow: var.$box-shadow
+
+          &-text
+            font-size: 18px
+            text-align: left
+
+        &-content
+          .page-catalog__categories-types
+            &-field
+              display: flex
+              flex-direction: column
+
+            &-item
+              box-shadow: none
+              border: none
+              padding: 15px 40px
+              border-radius: 0
+              text-align: left
+              font-size: 15px
+
+              &:hover
+                background: var.$color-blue
+
+      &-types
+        display: none
+
+  .footer
+    padding: 100px 20px
+
+    &__copyright
+      &-text
+        font-size: 18px
+        
+      &-link
+        font-size: 18px
+
+    &__schedule
+      &-title
+        font-size: 18px
+        
+      &-item
+        font-size: 18px
+        gap: 8px
+
+    &__contacts
+      &-title
+        font-size: 18px
+        
+      &-item
+        gap: 15px
+        font-size: 18px
+
+        img
+          width: 20px
+
+    &__nav
+      gap: 20px
+
+    &__link
+      font-size: 18px
+
+    &__text
+      font-size: 18px
+
+    &__box
+      max-width: 220px
+
+  .faq
+    padding: 100px 20px
+
+    &__box
+      gap: 20px
+
+    &__item
+      gap: 10px
+
+      &-content
+        border-radius: 10px
+
+      &-text
+        font-size: 18px
+        padding: 20px 60px
+        border-radius: 10px
+
+      &-arrow
+        width: 40px
+        height: 40px
+        min-width: 40px
+
+        img
+          width: 18px
+
+      &-button
+        padding: 20px 60px
+        border-radius: 10px
+        gap: 20px
+
+        &-box
+          gap: 20px
+
+      &-title
+        font-size: 18px
+      
+      &-num
+        border-radius: 10px
+        font-size: 24px
+        width: 40px
+        min-width: 40px
+        height: 40px
+
+    &__row
+      margin-bottom: 80px
+      gap: 60px
+
+    &__leaf
+      width: 80px
+      top: 100px
+      left: calc(50% + 300px)
+
+    &__title
+      margin-bottom: 80px
+
+    &__img
+      width: 450px
+      min-width: 450px
+      margin-bottom: -100px
+
+  .help
+    padding: 100px 20px
+
+    &__slider
+      &-card
+        padding: 20px
+        border-radius: 10px
+
+        &-title
+          font-size: 20px
+          margin-bottom: 15px
+
+        &-text
+          font-size: 18px
+          margin-bottom: 15px
+
+        &-date
+          font-size: 15px
+
+        &-link
+          width: 40px
+          min-width: 40px
+          height: 40px
+
+          img
+            width: 13px
+            height: 13px
+
+        &-box
+          padding: 20px 0 0
+
+        &-img
+          border-radius: 10px 10px 0 0
+
+      &-window
+        padding: 40px 0 35px
+
+      &-pagination
+        gap: 20px
+
+        &-button
+          width: 20px
+          height: 20px
+          borderradius: 5px
+
+    &__link
+      gap: 25px
+      font-size: 18px
+
+      img
+        width: 45px
+
+    &__branch
+      display: block
+      position: absolute
+      left: 0
+      top: 140px
+      z-index: 1
+
+    &__title
+      margin-bottom: 20px
+
+    &__text
+      font-size: 20px
+      margin-bottom: 80px
+
+
+  .about
+    padding: 100px 20px
+
+    &__content
+      width: calc(50% - 40px)
+
+    &__imgs
+      width: calc(50% - 40px)
+
+      &-main
+        border-radius: 10px
+
+      &-slider
+        &-button
+          border-radius: 10px
+
+      &-box
+        gap: 20px
+
+    &__title
+      margin-bottom: 50px
+
+    &__text
+      font-size: 20px
+      margin-bottom: 50px
+
+    &__leaf
+      width: 100px
+
+      left: calc(50% - 200px)
+      right: auto
+
+    &__row
+      gap: 80px
+
+    &__items
+      display: grid
+      grid-template-columns: repeat(4, 1fr)
+      gap: 30px
+      margin-bottom: 50px
+
+    &__item
+      &-title
+        font-size: 35px
+        margin-bottom: 5px
+        white-space: nowrap
+
+      &-text
+        font-size: 18px
+
+      &-leafs
+        width: 114px
+        left: -5px
+        top: -25px
+
+  .feature
+    padding: 100px 20px
+
+    &__branch
+      position: absolute
+      display: block
+      right: 0
+      bottom: 59px
+      z-index: 1
+
+    &__leaf
+      width: 80px
+      right: 530px
+      top: -35px
+      z-index: 3
+
+    &__text-img
+      right: -174px
+      top: 27px
+
+
+    &__tree
+      width: 120px
+
+    &__card
+      padding: 0 0 0 140px
+      position: relative
+      z-index: 2
+      border-radius: 10px
+
+      &-content
+        padding: 75px 0 150px
+        max-width: 560px
+
+      &-img
+        width: 640px
+        min-width: 640px
+
+  .advantages
+    padding: 100px 20px
+
+    &__title
+      margin-bottom: 80px
+
+    &__row
+      margin-bottom: 50px
+
+    &__card
+      width: calc(25% - 15px)
+      padding: 45px 36px 50px
+      border-radius: 10px
+
+      &-title
+          font-size: 18px
+          margin-bottom: 15px
+
+      &-text
+          font-size: 18px
+
+      &-icon
+          height: 55px
+          width: auto
+          margin-bottom: 25px
+
+  .reviews
+    padding: 100px 20px
+
+    &__slider
+      &-card
+        &-content
+          padding: 57px 60px 57px 40px
+
+        &-name
+          font-size: 18px
+
+        &-top
+          margin-bottom: 20px
+
+        &-info
+          margin-bottom: 20px
+          gap: 15px
+
+        &-rate
+          gap: 5px
+
+          img
+            width: 16px
+
+        &-date
+          font-size: 18px
+
+        &-text
+          font-size: 18px
+
+      &-window
+        padding: 50px 0
+
+      &-pagination
+        gap: 20px
+
+        &-button
+          width: 20px
+          height: 20px
+          borderradius: 5px
+
+      &-wrap
+        gap: 80px
+
+      &-arrow
+        width: 60px
+        min-width: 60px
+        height: 60px
+
+        img
+          width: 15px
+
+    &__title
+      margin-bottom: 20px
+
+    &__box
+      width: calc(100% - 280px)
+
+    &__link
+      font-size: 18px
+      gap: 25px
+
+      img
+        width: 45px
+
+    &__text
+      font-size: 20px
+      margin: 0 auto 80px
+      max-width: 1080px
+
+    &__slider
+      &-card
+        border-radius: 10px
+
+        &-img
+          width: 580px
+          min-width: 580px
+
+  .cases
+    padding: 120px 20px
+
+    &__title
+      margin-bottom: 20px
+
+    &__text
+      font-size: 20px
+      margin-bottom: 80px
+      max-width: 1000px
+
+    &__link
+      gap: 25px
+      font-size: 18px
+
+      img
+        width: 45px
+
+    &__arrows
+      gap: 25px
+
+    &__arrow
+      width: 45px
+
+    &__slider
+      &-window
+        padding: 40px 0
+
+    &__card
+      &-img
+        aspect-ratio: 1.5
+
+      &-type
+        top: 20px
+        left: 16px
+        font-size: 15px
+        padding: 5px 10px
+
+      &-content
+        padding: 40px 20px 32px
+
+      &-title
+        font-size: 18px
+
+      &-row
+        margin-bottom: 10px
+
+      &__item, &-text
+        font-size: 18px
+
+  .services
+    padding: 120px 20px
+
+    &__row
+      display: flex
+      flex-direction: row
+      flex-wrap: wrap
+      max-width: none
+      align-items: stretch
+
+      &:has(.services__card--active)
+        .services__card
+          flex: 1 1 calc((100% - 80px) / 6)
+          max-width: calc((100% - 80px) / 6)
+
+          &--active
+            flex: 2 1 calc((100% - 80px) / 3)
+            max-width: calc((100% - 80px) / 3)
+
+            .services__card
+              &-video
+                max-height: 300px
+
+                &--cover
+                  max-height: none
+
+                &--small
+                  min-width: 0
+                  max-height: 335px
+
+                &--big
+                  height: 300px
+                  max-height: none
+
+              &-title
+                &--small
+                  max-width: 200px
+
+              &-text
+                &--small
+                  max-width: 200px
+
+    &__card
+      flex: 1 1 calc((100% - 80px) / 5)
+      width: auto
+      max-width: calc((100% - 80px) / 5)
+      min-width: 0
+      transition: 0.3s
+      justify-content: space-between
+
+      &--last
+        .services__card-link
+          position: absolute
+          margin: 0
+          left: 20px
+          top: 40px
+
+      &-link
+        position: relative
+        left: auto
+        top: auto
+        right: auto
+        bottom: auto
+        width: 45px
+        height: 45px
+        margin-bottom: 30px
+
+        img
+          width: 15px
+
+      &-title
+        font-size: 18px
+        margin-bottom: 15px
+        max-width: none
+
+      &-text
+        font-size: 18px
+        max-width: none
+
+      &-video
+        max-height: 250px
+        min-width: 100%
+        object-fit: cover
+
+      &-content
+        min-height: 540px
+
+      &-scale
+        height: 20px
+
+  .calendar
+    padding: 120px 20px 100px
+
+    &__cards
+      &-field
+        gap: 20px 30px
+
+      &-window
+        padding: 80px 0 20px
+
+    &__card
+      border-radius: 10px
+      padding: 40px
+
+      &--active
+        min-height: 450px
+
+      &-img
+        width: 300px
+
+      &-title
+        font-size: 24px
+        margin-bottom: 20px
+
+      &-list
+        gap: 10px
+        margin-bottom: 20px
+        max-width: 450px
+        
+      &-item
+        font-size: 18px
+
+    &__buttons
+      &::before
+        top: 86px
+        height: 2px
+
+    &__button
+      &--active
+        .calendar__button
+          &-marker
+            width: 23px
+            height: 23px
+
+            &-dot
+              width: 15px
+              height: 15px
+
+      &:not(:first-child)
+        .calendar__button-month:first-child
+            padding-left: 16px
+
+      &-scale
+        height: 20px
+
+      &-line
+        width: 2px
+        height: 12px
+
+        &--large
+          height: 20px
+
+        &--medium
+          height: 16px
+
+      &-img
+        width: 55px
+        height: 60px
+
+      &-marker-box
+        width: 23px
+        height: 23px
+        margin-bottom: 15px
+
+      &-text
+        margin-bottom: 25px
+        font-size: 18px
+
+      &-marker
+        width: 16px
+        height: 16px
+
+        &-dot
+          width: 10px
+          height: 10px
+
+      &-month
+        gap: 16px
+
+
+        &:not(:first-child)
+            padding-left: 16px
+
+    &__title
+      margin-bottom: 20px
+      max-width: 400px
+
+    &__text
+      font-size: 20px
+      max-width: 550px
+
+  .support
+    background: var.$color-white
+    padding: 134px 20px
+
+    &__box
+      max-width: 600px
+
+    &__img-text
+      left: 290px
+      transform: translateY(calc(100% - 40px))
+
+    &__button
+      .button__content
+        img
+          width: 40px
+
+    &__container
+      max-width: 1360px
+      padding: 0
+      gap: 25px
+      border-radius: 10px
+      justify-content: flex-end
+      padding-right: 20px
+
+    &__tree
+      width: 132px
+      bottom: 0
+
+    &__img
+      width: 578px
+      transform: none
+
+    &__title
+      max-width: 580px
+      margin-bottom: 20px
+
+    &__text
+      font-size: 18px
+      margin-bottom: 45px
+
+    &__leaf
+      width: auto
+      top: 90px
+      left: 50%
+
+  .catalog
+    padding: 120px 20px
+
+    &__box
+      display: flex
+      align-items: stretch
+      justify-content: space-between
+      width: 100%
+
+    &__link
+      width: 400px
+      min-width: 400px
+      margin: 0 0 20px
+      height: auto
+      align-self: stretch
+
+      &-row
+        flex-direction: column-reverse
+        align-items: flex-end
+        gap: 40px
+
+      &-title
+        font-size: 20px
+
+      &-arrow
+        width: 45px
+        height: 45px
+
+        img
+          width: 15px
+          height: 15px
+
+      &-trees
+        width: calc(100% - 60px)
+        left: 60px
+
+      &-scale
+        height: calc(100% - 40px)
+
+    &__slider
+      width: calc(100% - 420px)
+      
+      &-card
+        border-radius: 10px
+        padding: 20px
+
+        &-img
+          height: 240px
+          border-radius: 10px 10px 0 0
+
+        &-box
+          padding: 0
+
+        &-category
+          font-size: 16px
+          margin-bottom: 20px
+
+        &-name, 
+        &-type
+          font-size: 18px
+
+        &-link
+          width: 45px
+          min-width: 45px
+          height: 45px
+
+          img
+            width: 15px
+            height: 15px
+
+    &__title
+      margin-bottom: 20px
+
+    &__text
+      margin-bottom: 50px
+      font-size: 20px
+
+    &__buttons
+      &-window
+        padding-bottom: 80px
+
+      &-item
+        padding: 5px 20px 5px 5px
+        height: 50px
+        border-radius: 25px
+
+        &-text
+          font-size: 15px
+
+        &-icon
+          width: 40px
+          min-width: 40px
+          height: 40px
+
+    &__branch
+      width: 130px
+
+  .info
+    padding: 120px 20px
+
+    &__row
+      gap: 20px
+    
+    &__card
+      min-height: 280px
+      padding: 40px
+
+      &-img
+        width: 200px
+
+      &-box
+        width: calc(100% - 160px)
+
+      &-title
+        font-size: 20px
+        margin-bottom: 10px
+
+      &-text
+        font-size: 18px
+        margin-bottom: 20px
+
+      &-button
+        min-height: 48px
+
+        .button
+          &__text
+            font-size: 15px
+        
+
+  .main
+    padding: 160px 20px 150px
+
+    &__slider
+      width: 800px
+
+      &-smoke
+        width: 1920px
+
+      &-pagination
+        gap: 14px
+
+        &-button
+          width: 20px
+          height: 20px
+
+    &__container
+      position: static
+
+    &__box
+      max-width: 720px
+
+    &__title
+      font-size: 56px
+      margin-bottom: 25px
+      max-width: 700px
+
+    &__subtitle
+      font-size: 24px
+      margin-bottom: 45px
+
+    &__cards
+      gap: 35px
+
+    &__card
+      gap: 15px
+
+      &-box
+        display: flex
+        flex-direction: column
+        gap: 5px
+
+      &-title, &-text
+        font-size: 18px
+
+      &-icon
+        width: 55px
+        min-width: 55px
+
+  .header
+    &__tel
+      gap: 20px
+
+      img
+        width: 30px
+        height: 30px
+
+      &-text
+        font-size: 25px
+
+    &__socials
+      gap: 20px
+
+      &-link
+        img
+          width: 40px
+          height: 40px
+
+    &__nav
+      gap: 35px
+
+    &__link
+      font-size: 18px
+
+      &::after
+        bottom: -15px
+
+    &__top
+      padding: 25px 0
+
+      &-box
+        gap: 55px
+
+    &__bottom
+      max-width: 1400px
+
+    &__search
+
+      &-input
+        padding-left: 85px
+
+      &-button
+        width: 65px
+
+        img
+          width: 25px
+          height: 25px
+
+  

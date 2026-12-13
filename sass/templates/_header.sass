@@ -1,0 +1,93 @@
+@use '../abstract/vartiables' as var
+    
+.header
+    padding: 0
+    background: var.$color-white
+    max-width: none
+
+    &__top
+        display: none
+    
+    &__bottom
+        display: flex
+        flex-direction: column
+
+    &__second
+        width: 100%
+        padding: 10px 20px
+        max-width: 580px
+        margin: 0 auto
+
+    &__main
+        padding: 15px 20px
+        width: 100%
+        border-bottom: 1px solid var.$color-green5
+
+        &-container
+            display: flex
+            justify-content: space-between
+            align-items: center
+
+        &-box
+            display: flex
+            align-items: center
+            gap: 30px
+
+    &__tel
+        display: flex
+        align-items: center
+
+    &__burger
+        display: flex
+        align-items: center
+        justify-content: center
+        width: 30px
+        height: 35px
+        border: none
+        background: none
+        cursor: pointer
+
+    &__search
+        width: 100%
+        display: flex
+        position: relative
+
+        &-button
+            position: absolute
+            left: 0
+            top: 0
+            width: 50px
+            height: 100%
+            z-index: 2
+            background: none
+            border: none
+            cursor: pointer
+
+            &::after
+                content: ''
+                position: absolute
+                right: 0
+                top: 10px
+                width: 1px
+                height: calc(100% - 20px)
+                background: var.$color-gray2
+
+            img
+                width: 20px
+                height: 20px
+
+        &-input
+            box-shadow: inset -1px -1px 2px 0 #fff, inset 1px 1px 2px 0 rgba(170, 170, 204, 0.5)
+            background: var.$color-blue
+            border: 1px solid var.$color-white
+            border-radius: 10px
+            padding-left: 60px
+            position: relative
+            z-index: 1
+            font-style: italic
+            height: 50px
+
+    &__button
+        display: none
+
+    

@@ -1,0 +1,90 @@
+@use '../abstract/vartiables' as var
+  
+@media screen and (min-width: 768px)
+  // settings
+  .container
+    max-width: 720px
+  // settings
+
+  .page-catalog
+    padding: 50px 20px
+
+    &__content
+      padding: 45px 20px
+
+    &__items
+      gap: 20px
+    
+  .navbar
+    gap: 20px
+
+  .advantages
+    &__scale
+      img
+        width: 1200px
+        min-width: 1200px
+
+    &__row
+      flex-direction: row
+      flex-wrap: wrap
+      gap: 20px
+      justify-content: center
+
+    &__card
+      width: calc(50% - 10px)
+    
+  .reviews
+    &__box
+      width: calc(100% - 110px)
+      margin: 0 auto
+
+    &__slider
+      &-wrap
+        display: flex
+        align-items: center
+        gap: 10px
+
+      &-arrow
+        display: flex
+        width: 45px
+        min-width: 45px
+        height: 45px
+        align-items: center
+        justify-content: center
+        background: var.$color-green5
+        border: 1px solid var.$color-white
+        box-shadow: var.$box-shadow
+        border-radius: 50%
+        cursor: pointer
+        transition: all 0.3s ease
+
+        &:hover
+          background: var.$color-green
+          border: 1px solid var.$color-green
+
+        img
+          width: 12px
+
+  .cases
+    &__container
+      max-width: 540px
+
+  .header
+    &__second
+      max-width: 760px
+
+  .main
+    &__container
+      max-width: 760px
+
+    &__slider
+      left: auto
+      margin-left: auto
+      right: 20px
+
+      &-pagination
+        left: 0
+
+      &-window
+        left: 0
+        width: 100%

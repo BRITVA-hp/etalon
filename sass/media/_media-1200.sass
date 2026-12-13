@@ -1,0 +1,382 @@
+@use '../abstract/vartiables' as var
+  
+@media screen and (min-width: 1200px)
+  // settings
+  .container
+      max-width: 1140px
+
+  body
+    padding: 0
+  // settings
+
+  //common
+  .logo
+    &__img
+      img
+        max-width: 130px
+
+    &__box
+      gap: 5px
+
+      &-img
+        img
+          max-width: 130px
+
+      &-text
+        font-size: 10px
+  //common
+
+  .menu
+    display: none
+
+  .footer
+    &__schedule
+      &-title
+        text-align: left
+        margin-bottom: 20px
+
+      &-item
+        align-items: flex-start
+        margin-bottom: 35px
+
+    &__contacts
+      max-width: 260px
+
+      &-title
+        text-align: left
+        margin-bottom: 20px
+
+      &-row
+        flex-direction: column
+        align-items: flex-start
+        gap: 20px
+
+      &-item
+        flex-direction: row
+        text-align: left
+        align-items: flex-start
+        width: auto
+
+    &__copyright
+      align-self: flex-end
+
+      &-text
+        text-align: right
+        margin-bottom: 40px
+
+      &-link
+        text-align: right
+
+    &__box
+      align-items: flex-start
+      max-width: 160px
+
+    &__text
+      text-align: left
+
+    &__row
+      align-items: flex-start
+      flex-direction: row
+      justify-content: space-between
+      gap: 20px
+
+    &__nav
+      grid-template-rows: repeat(3, 1fr)
+      grid-template-columns: none
+      grid-auto-flow: column
+      gap: 20px
+
+    &__link
+      white-space: nowrap
+      text-align: left
+      justify-content: flex-start
+
+  .faq
+    &__scale
+      img
+        width: 1640px
+        min-width: 1640px
+
+  .about
+    &__items
+      margin-bottom: 30px
+      gap: 20px
+
+    &__button
+      display: none
+      margin: 0
+
+      &--desktop
+        display: flex
+
+    &__row
+      flex-direction: row
+      align-items: flex-start
+      position: relative
+
+    &__content
+      width: calc(60% - 15px)
+
+    &__imgs
+      width: calc(40% - 15px)
+      position: sticky
+      top: 0
+
+      &-main
+        aspect-ratio: 1.8
+
+  .feature
+    &__tree
+      left: 0
+
+    &__card
+      padding: 0 0 0 100px
+
+      &-img
+        max-width: none
+        width: 450px
+        min-width: 450px
+
+  .advantages
+    &__scale
+      img
+        width: 1640px
+        min-width: 1640px
+
+  .reviews
+    &__slider-card
+      &-img
+        width: 400px
+        min-width: 400px
+
+  .navbar
+    display: none
+
+  .support
+    &__container
+      flex-direction: row
+      justify-content: center
+      padding: 50px 20px
+
+    &__button
+      margin: 0
+
+    &__img-text
+      transform: translateY(calc(100% - 40px))
+      left: 250px
+
+    &__img
+      width: 350px
+      transform: translateY(50px)
+
+  .main
+    &__container
+      position: relative
+
+    &__box
+      max-width: 650px
+
+      &-block
+        max-width: none
+        margin-bottom: 45px
+
+    &__title
+      max-width: 330px
+    
+    &__button
+      margin: 0
+
+    &__slider
+      position: absolute
+      margin: 0
+      bottom: 0
+      right: 0
+
+      .main__slider-pagination
+        justify-content: flex-end
+        bottom: 20px
+        padding: 0 20px
+
+      &-smoke
+        transform: none
+        left: auto
+        right: 0
+
+
+  .header
+    box-shadow: 0 2px 4px 0 rgba(26, 46, 26, 0.05)
+
+    &__button
+      display: flex
+      border-radius: 10px
+
+      .button__icon
+        border-radius: 10px 0 0 10px
+
+        img
+          height: auto
+          width: 24px
+
+    &__burger
+      display: none
+
+
+    &__bottom
+      padding: 15px 0
+      max-width: 1140px
+      margin: 0 auto
+      flex-direction: row
+      justify-content: space-between
+      align-items: center
+
+    &__nav
+      display: flex
+      gap: 15px
+
+    &__link
+      text-decoration: none
+      color: var.$color-black
+      font-size: 16px
+      font-weight: 400
+      line-height: 1.2
+      position: relative
+
+      &::after
+        content: ''
+        position: absolute
+        bottom: -10px
+        left: 0
+        width: 0
+        height: 3px
+        background-color: var.$color-green2
+        transition: width 0.3s ease
+
+      &:hover
+        &::after
+          display: block
+          width: 100%
+
+      &--active
+        font-weight: 700
+        color: var.$color-green2
+
+        &::after
+          display: block
+          width: 100%
+
+    &__second
+      display: flex
+      gap: 20px
+      width: 80%
+
+    &__main
+      width: 20%
+
+    &__main, &__second
+      max-width: none
+      border: none
+      padding: 0
+
+    &__top
+      border-bottom: 1px solid var.$color-green5
+      display: block
+      padding: 20px 0
+
+      &-container
+        display: flex
+        justify-content: space-between
+        align-items: center
+        margin: 0 auto
+
+      &-box
+        display: flex
+        align-items: center
+        gap: 30px
+
+    &__socials
+      display: flex
+      align-items: center
+      gap: 10px
+
+      &-link
+        text-decoration: none
+        display: flex
+
+        img
+          width: 30px
+          height: 30px
+
+    &__tel
+      text-decoration: none
+      gap: 10px
+
+      img
+        min-width: 20px
+        width: 20px
+        height: 20px
+
+      &--mobile
+        display: none
+
+      &-text
+        font-family: var.$font-roboto
+        font-size: 18px
+        font-weight: 700
+        line-height: 1.2
+        color: var.$color-black
+
+  .calendar
+    &__row
+      display: flex
+      justify-content: space-between
+      align-items: flex-end
+
+    &__buttons
+      margin: 0
+
+    &__text
+      margin-bottom: 0
+      text-align: left
+      max-width: 450px
+
+    &__title
+      text-align: left
+      max-width: 300px
+
+    &__cards
+      &-window
+        overflow: visible
+
+      &-field
+        gap: 20px
+        display: grid
+        grid-template: minmax(0, 1fr) minmax(0, 1fr) / 1fr 1fr
+
+    &__card
+      min-width: 0
+      cursor: pointer
+      background: var.$color-blue
+      display: flex
+      flex-direction: column
+      border: 1px solid var.$color-white
+
+      &--active
+        grid-area: 1 / 1 / 3 / 2
+        align-self: start
+        justify-content: center
+        background: var.$color-green8
+        min-height: 330px
+        border: 1px solid var.$color-green
+
+      &:not(&--active)
+        min-height: 0
+        overflow: hidden
+
+        .calendar__card-list
+          overflow: hidden
+          min-height: 0
+          flex: 1 1 auto
+
+        .calendar__card-title,
+        .calendar__card-link
+          flex-shrink: 0
