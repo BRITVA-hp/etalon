@@ -1,0 +1,193 @@
+@use '../../abstract/vartiables' as var
+
+.page-product
+    padding: 50px 10px
+
+    &__info
+        margin-bottom: 45px
+
+        &-buttons
+            &-window
+                width: 100%
+                overflow: hidden
+                padding: 45px 0
+
+            &-field
+                display: flex
+                width: max-content
+                min-width: max-content
+                margin: 0
+                border: 1px solid var.$color-white
+                box-shadow: var.$box-shadow
+                border-radius: 10px
+                overflow: hidden
+
+            .page-product__info-buttons-field
+                margin: 0
+
+            &-item
+                padding: 11px 20px
+                font-family: var.$font-roboto
+                font-weight: 400
+                font-size: 15px
+                line-height: 120%
+                text-align: center
+                text-transform: uppercase
+                background: var.$color-blue
+                border: none
+                border-right: 1px solid var.$color-green9
+                white-space: nowrap
+                width: auto
+                flex-shrink: 0
+                cursor: pointer
+
+                &:last-child
+                    border-right: none
+
+                &--active
+                    background: var.$color-green9
+                    font-weight: 700
+
+        &-content
+            font-family: var.$font-roboto
+            font-weight: 400
+            font-size: 15px
+            line-height: 120%
+            color: var.$color-black
+
+    &__container
+        background: var.$color-white
+        border-radius: 5px
+        padding: 40px 20px
+        box-shadow: var.$box-shadow
+
+    &__main
+        margin-bottom: 15px
+
+        &-button
+            width: 100%
+            max-width: 320px
+            margin: 0 auto
+
+        &-info
+            display: flex
+            flex-direction: column
+            gap: 30px
+            width: 100%
+
+        &-characteristics
+            display: flex
+            flex-direction: column
+            gap: 20px
+            width: 100%
+            max-width: max-content
+            margin: 0 auto
+
+            &-item
+                display: flex
+                flex-direction: column
+                gap: 7px
+                padding-right: 10px
+                border-right: 1px solid var.$color-gray2
+
+                &:last-child
+                    padding: 0
+                    border: none
+
+                &-title
+                    font-family: var.$font-roboto
+                    font-size: 15px
+                    font-weight: 400
+                    line-height: 120%
+                    color: var.$color-black
+                    opacity: 0.6
+
+                &-value
+                    font-family: var.$font-roboto
+                    font-size: 15px
+                    font-weight: 700
+                    line-height: 120%
+                    color: var.$color-black
+
+            &-row
+                display: flex
+                justify-content: center
+                flex-wrap: wrap
+                gap: 15px 10px
+                width: 100%
+                padding-bottom: 20px
+                border-bottom: 1px solid var.$color-gray2
+
+                &:last-child
+                    padding: 0
+                    border: none
+
+        &-requirements
+            display: flex
+            flex-wrap: wrap
+            gap: 6px
+            width: 100%
+            justify-content: center
+
+            &-item
+                width: 40px
+                min-width: 40px
+                height: 40px
+                display: flex
+                align-items: center
+                justify-content: center
+
+                img
+                    height: 28px
+                    width: auto
+
+        &-sliders
+            max-width: 614px
+            margin: 0 auto 45px
+
+        &-thumbs
+            display: none
+
+        &-slider
+            &-window
+                width: 100%
+                overflow: hidden
+                padding: 45px 0 20px
+
+            &-field
+                display: flex
+
+            &-card
+                position: relative
+                width: 100%
+                aspect-ratio: 1.06
+                background: var.$color-blue
+                border-radius: 5px
+                overflow: hidden
+
+                img
+                    position: absolute
+                    top: 0
+                    left: 0
+                    width: 100%
+                    height: 100%
+                    object-fit: cover
+
+            &-pagination
+                display: flex
+                justify-content: center
+                align-items: center
+                gap: 10px
+
+                &-button
+                    width: 10px
+                    height: 10px
+                    background: var.$color-green9
+                    border-radius: 3px
+                    border: none
+                    box-shadow: var.$box-shadow
+                    cursor: pointer
+                    padding: 0
+
+                    &--active
+                        background: var.$color-green

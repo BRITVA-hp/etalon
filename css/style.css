@@ -548,132 +548,132 @@ body {
 }
 @keyframes noise-anim {
   0% {
-    clip: rect(56px, 9999px, 55px, 0);
+    clip: rect(4px, 9999px, 87px, 0);
   }
   5% {
-    clip: rect(52px, 9999px, 47px, 0);
+    clip: rect(77px, 9999px, 53px, 0);
   }
   10% {
-    clip: rect(30px, 9999px, 42px, 0);
+    clip: rect(50px, 9999px, 66px, 0);
   }
   15% {
-    clip: rect(70px, 9999px, 60px, 0);
+    clip: rect(74px, 9999px, 91px, 0);
   }
   20% {
-    clip: rect(79px, 9999px, 45px, 0);
+    clip: rect(42px, 9999px, 6px, 0);
   }
   25% {
-    clip: rect(2px, 9999px, 21px, 0);
+    clip: rect(25px, 9999px, 44px, 0);
   }
   30% {
-    clip: rect(89px, 9999px, 2px, 0);
+    clip: rect(71px, 9999px, 88px, 0);
   }
   35% {
-    clip: rect(78px, 9999px, 98px, 0);
+    clip: rect(30px, 9999px, 9px, 0);
   }
   40% {
-    clip: rect(59px, 9999px, 4px, 0);
+    clip: rect(20px, 9999px, 17px, 0);
   }
   45% {
-    clip: rect(30px, 9999px, 53px, 0);
+    clip: rect(64px, 9999px, 75px, 0);
   }
   50% {
-    clip: rect(76px, 9999px, 76px, 0);
+    clip: rect(28px, 9999px, 29px, 0);
   }
   55% {
-    clip: rect(100px, 9999px, 12px, 0);
+    clip: rect(66px, 9999px, 10px, 0);
   }
   60% {
-    clip: rect(8px, 9999px, 45px, 0);
+    clip: rect(15px, 9999px, 71px, 0);
   }
   65% {
-    clip: rect(10px, 9999px, 52px, 0);
+    clip: rect(84px, 9999px, 20px, 0);
   }
   70% {
-    clip: rect(100px, 9999px, 25px, 0);
+    clip: rect(92px, 9999px, 91px, 0);
   }
   75% {
-    clip: rect(62px, 9999px, 38px, 0);
+    clip: rect(30px, 9999px, 77px, 0);
   }
   80% {
-    clip: rect(75px, 9999px, 24px, 0);
+    clip: rect(86px, 9999px, 44px, 0);
   }
   85% {
-    clip: rect(70px, 9999px, 76px, 0);
+    clip: rect(84px, 9999px, 25px, 0);
   }
   90% {
-    clip: rect(9px, 9999px, 46px, 0);
+    clip: rect(60px, 9999px, 31px, 0);
   }
   95% {
-    clip: rect(60px, 9999px, 72px, 0);
+    clip: rect(95px, 9999px, 75px, 0);
   }
   100% {
-    clip: rect(92px, 9999px, 39px, 0);
+    clip: rect(17px, 9999px, 76px, 0);
   }
 }
 @keyframes noise-anim-2 {
   0% {
-    clip: rect(91px, 9999px, 14px, 0);
+    clip: rect(49px, 9999px, 55px, 0);
   }
   5% {
-    clip: rect(55px, 9999px, 11px, 0);
+    clip: rect(82px, 9999px, 100px, 0);
   }
   10% {
-    clip: rect(86px, 9999px, 23px, 0);
+    clip: rect(58px, 9999px, 8px, 0);
   }
   15% {
-    clip: rect(39px, 9999px, 15px, 0);
+    clip: rect(86px, 9999px, 33px, 0);
   }
   20% {
-    clip: rect(81px, 9999px, 39px, 0);
+    clip: rect(55px, 9999px, 13px, 0);
   }
   25% {
-    clip: rect(94px, 9999px, 21px, 0);
+    clip: rect(69px, 9999px, 51px, 0);
   }
   30% {
-    clip: rect(92px, 9999px, 32px, 0);
+    clip: rect(95px, 9999px, 24px, 0);
   }
   35% {
-    clip: rect(19px, 9999px, 16px, 0);
+    clip: rect(59px, 9999px, 76px, 0);
   }
   40% {
-    clip: rect(56px, 9999px, 15px, 0);
+    clip: rect(3px, 9999px, 67px, 0);
   }
   45% {
-    clip: rect(23px, 9999px, 30px, 0);
+    clip: rect(42px, 9999px, 55px, 0);
   }
   50% {
-    clip: rect(51px, 9999px, 66px, 0);
+    clip: rect(14px, 9999px, 69px, 0);
   }
   55% {
-    clip: rect(89px, 9999px, 27px, 0);
+    clip: rect(90px, 9999px, 61px, 0);
   }
   60% {
-    clip: rect(66px, 9999px, 65px, 0);
+    clip: rect(18px, 9999px, 69px, 0);
   }
   65% {
-    clip: rect(80px, 9999px, 22px, 0);
+    clip: rect(99px, 9999px, 63px, 0);
   }
   70% {
-    clip: rect(99px, 9999px, 1px, 0);
+    clip: rect(30px, 9999px, 17px, 0);
   }
   75% {
-    clip: rect(36px, 9999px, 99px, 0);
+    clip: rect(99px, 9999px, 67px, 0);
   }
   80% {
-    clip: rect(34px, 9999px, 45px, 0);
+    clip: rect(32px, 9999px, 36px, 0);
   }
   85% {
-    clip: rect(62px, 9999px, 77px, 0);
+    clip: rect(38px, 9999px, 11px, 0);
   }
   90% {
-    clip: rect(15px, 9999px, 44px, 0);
+    clip: rect(30px, 9999px, 93px, 0);
   }
   95% {
-    clip: rect(38px, 9999px, 61px, 0);
+    clip: rect(25px, 9999px, 31px, 0);
   }
   100% {
-    clip: rect(18px, 9999px, 48px, 0);
+    clip: rect(5px, 9999px, 38px, 0);
   }
 }
 @keyframes pulse {
@@ -2430,7 +2430,7 @@ body {
   opacity: 0.5;
 }
 .about__imgs-slider-button--active {
-  border-color: #f89e24;
+  border-color: #76b729;
   opacity: 1;
 }
 .about__imgs-slider-button img {
@@ -3201,6 +3201,201 @@ body {
   text-decoration: underline;
 }
 
+.page-product {
+  padding: 50px 10px;
+}
+.page-product__info {
+  margin-bottom: 45px;
+}
+.page-product__info-buttons-window {
+  width: 100%;
+  overflow: hidden;
+  padding: 45px 0;
+}
+.page-product__info-buttons-field {
+  display: flex;
+  width: -moz-max-content;
+  width: max-content;
+  min-width: -moz-max-content;
+  min-width: max-content;
+  margin: 0;
+  border: 1px solid #fff;
+  box-shadow: 0 10px 10px rgba(26, 46, 26, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.page-product__info-buttons .page-product__info-buttons-field {
+  margin: 0;
+}
+.page-product__info-buttons-item {
+  padding: 11px 20px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 120%;
+  text-align: center;
+  text-transform: uppercase;
+  background: #edf7f3;
+  border: none;
+  border-right: 1px solid #dbeec3;
+  white-space: nowrap;
+  width: auto;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.page-product__info-buttons-item:last-child {
+  border-right: none;
+}
+.page-product__info-buttons-item--active {
+  background: #dbeec3;
+  font-weight: 700;
+}
+.page-product__info-content {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 120%;
+  color: #151515;
+}
+.page-product__container {
+  background: #fff;
+  border-radius: 5px;
+  padding: 40px 20px;
+  box-shadow: 0 10px 10px rgba(26, 46, 26, 0.1);
+}
+.page-product__main {
+  margin-bottom: 15px;
+}
+.page-product__main-button {
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+}
+.page-product__main-info {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 100%;
+}
+.page-product__main-characteristics {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: -moz-max-content;
+  max-width: max-content;
+  margin: 0 auto;
+}
+.page-product__main-characteristics-item {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding-right: 10px;
+  border-right: 1px solid rgba(21, 21, 21, 0.4);
+}
+.page-product__main-characteristics-item:last-child {
+  padding: 0;
+  border: none;
+}
+.page-product__main-characteristics-item-title {
+  font-family: "Roboto", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 120%;
+  color: #151515;
+  opacity: 0.6;
+}
+.page-product__main-characteristics-item-value {
+  font-family: "Roboto", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 120%;
+  color: #151515;
+}
+.page-product__main-characteristics-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px 10px;
+  width: 100%;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(21, 21, 21, 0.4);
+}
+.page-product__main-characteristics-row:last-child {
+  padding: 0;
+  border: none;
+}
+.page-product__main-requirements {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  width: 100%;
+  justify-content: center;
+}
+.page-product__main-requirements-item {
+  width: 40px;
+  min-width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.page-product__main-requirements-item img {
+  height: 28px;
+  width: auto;
+}
+.page-product__main-sliders {
+  max-width: 614px;
+  margin: 0 auto 45px;
+}
+.page-product__main-thumbs {
+  display: none;
+}
+.page-product__main-slider-window {
+  width: 100%;
+  overflow: hidden;
+  padding: 45px 0 20px;
+}
+.page-product__main-slider-field {
+  display: flex;
+}
+.page-product__main-slider-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.06;
+  background: #edf7f3;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.page-product__main-slider-card img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+  object-fit: cover;
+}
+.page-product__main-slider-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.page-product__main-slider-pagination-button {
+  width: 10px;
+  height: 10px;
+  background: #dbeec3;
+  border-radius: 3px;
+  border: none;
+  box-shadow: 0 10px 10px rgba(26, 46, 26, 0.1);
+  cursor: pointer;
+  padding: 0;
+}
+.page-product__main-slider-pagination-button--active {
+  background: #76b729;
+}
+
 .modal {
   position: fixed;
   z-index: 199;
@@ -3485,6 +3680,67 @@ body {
 @media screen and (min-width: 768px) {
   .container {
     max-width: 720px;
+  }
+  .page-product__main-slider {
+    margin-bottom: 20px;
+  }
+  .page-product__main-slider-window {
+    padding: 45px 0 20px;
+    position: relative;
+    z-index: 1;
+  }
+  .page-product__main-slider-card {
+    aspect-ratio: 1.4;
+    border-radius: 10px;
+  }
+  .page-product__main-slider .page-product__main-slider-pagination {
+    gap: 20px;
+    width: 100%;
+    margin-top: -40px;
+    position: relative;
+    z-index: 2;
+    top: auto;
+    bottom: auto;
+    transform: translateY(-100%);
+  }
+  .page-product__main-slider .page-product__main-slider-pagination-button {
+    width: 20px;
+    height: 20px;
+    border-radius: 5px;
+    border: 1px solid #fff;
+  }
+  .page-product__main-thumbs {
+    display: block;
+  }
+  .page-product__main-thumbs-window {
+    width: 100%;
+    overflow: hidden;
+  }
+  .page-product__main-thumbs-field {
+    display: flex;
+  }
+  .page-product__main-thumbs-card {
+    aspect-ratio: 1.5;
+    background: #edf7f3;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+    opacity: 0.5;
+    border: 2px solid transparent;
+    cursor: pointer;
+  }
+  .page-product__main-thumbs-card img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+  }
+  .page-product__main-thumbs-card--active {
+    opacity: 1;
+    border-color: #76b729;
   }
   .page-catalog {
     padding: 50px 20px;
@@ -4045,6 +4301,40 @@ body {
   .calendar__card:not(.calendar__card--active) .calendar__card-link {
     flex-shrink: 0;
   }
+  .page-product__container {
+    padding: 60px 20px;
+  }
+  .page-product__title {
+    text-align: left;
+    margin-bottom: 40px;
+  }
+  .page-product__main {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+  }
+  .page-product__main-sliders {
+    max-width: 550px;
+  }
+  .page-product__main-button {
+    margin: 0;
+  }
+  .page-product__main-info {
+    gap: 40px;
+  }
+  .page-product__main-requirements {
+    justify-content: flex-start;
+  }
+  .page-product__main-characteristics-row {
+    justify-content: flex-start;
+  }
+  .page-product__main-sliders {
+    margin: 0;
+  }
+  .page-product__main-slider-window {
+    padding-top: 0;
+  }
 }
 @media screen and (min-width: 1440px) {
   .container {
@@ -4090,6 +4380,66 @@ body {
   }
   .logo__box-text {
     font-size: 12px;
+  }
+  .page-product__info {
+    margin-bottom: 60px;
+  }
+  .page-product__info-buttons-window {
+    padding: 60px 0;
+    position: relative;
+    z-index: 1;
+  }
+  .page-product__info-buttons-item {
+    padding: 14px 40px;
+    font-size: 18px;
+  }
+  .page-product__info-content {
+    font-size: 18px;
+  }
+  .page-product__title {
+    margin-bottom: 50px;
+  }
+  .page-product__container {
+    padding: 120px 60px 100px;
+    border-radius: 10px;
+  }
+  .page-product__main {
+    gap: 60px;
+    margin-bottom: 20px;
+  }
+  .page-product__main-sliders {
+    max-width: 614px;
+  }
+  .page-product__main-info {
+    gap: 0;
+  }
+  .page-product__main-characteristics {
+    margin-bottom: 90px;
+  }
+  .page-product__main-characteristics-item {
+    gap: 10px;
+  }
+  .page-product__main-characteristics-item-title {
+    font-size: 18px;
+  }
+  .page-product__main-characteristics-item-value {
+    font-size: 20px;
+  }
+  .page-product__main-characteristics-row {
+    gap: 30px;
+  }
+  .page-product__main-requirements {
+    margin-bottom: 50px;
+    gap: 20px 15px;
+  }
+  .page-product__main-requirements-item {
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+  }
+  .page-product__main-requirements-item img {
+    height: 50px;
+    width: auto;
   }
   .breadcrumbs {
     padding: 50px 0;
@@ -5122,6 +5472,9 @@ body {
 @media screen and (min-width: 1680px) {
   .container {
     max-width: 1640px;
+  }
+  .page-product__container {
+    padding: 120px 140px 100px;
   }
   .page-catalog__content {
     padding: 40px 65px 100px;
