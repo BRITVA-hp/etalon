@@ -94,7 +94,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  const catalogSlider = document.querySelector('.catalog__slider-window');
+  const catalogSlider = document.querySelector('.catalog__slider:not(.page-product__related-slider) .catalog__slider-window');
 
   if (catalogSlider) {
     new Swiper(catalogSlider, {

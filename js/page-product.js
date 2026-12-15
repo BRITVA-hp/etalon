@@ -255,4 +255,24 @@ document.addEventListener('DOMContentLoaded', () => {
       setInfoContent(tabId);
     });
   }
+
+  const relatedSlider = document.querySelector('.page-product__related-slider');
+
+  if (relatedSlider) {
+    new Swiper(relatedSlider.querySelector('.catalog__slider-window'), {
+      slidesPerView: 'auto',
+      spaceBetween: 10,
+      freeMode: true,
+      centerInsufficientSlides: true,
+      mousewheel: {
+        forceToAxis: true,
+        releaseOnEdges: true,
+      },
+      breakpoints: {
+        1024: {
+          spaceBetween: 20,
+        },
+      },
+    });
+  }
 });

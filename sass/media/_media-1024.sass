@@ -41,6 +41,66 @@
     font-size: 16px
   // common
 
+  .page-product
+    &__container
+      position: relative
+      z-index: 2
+
+    &__leaf
+      display: block
+      position: absolute
+      z-index: 1
+      top: -30px
+      left: calc(50% + 200px)
+      width: 50px
+      pointer-events: none
+
+    &__branch
+      display: block
+      position: absolute
+      z-index: 1
+      pointer-events: none
+
+      &--top
+        top: 400px
+        right: 0
+        width: 80px
+
+      &--bottom
+        bottom: 0
+        right: 0
+        width: 100px
+
+    &__related
+      margin: 0
+      position: relative
+      z-index: 2
+
+      &-title
+        text-align: left
+
+    &__conditions
+      max-width: max-content
+
+      &-leaf
+        display: block
+        position: absolute
+        bottom: 20px
+        right: -20px
+        width: 50px
+
+      &-row
+        flex-direction: row
+        gap: 20px
+
+      &-list
+        padding-right: 20px
+        border-right: 1px solid var.$color-gray2
+
+        &:last-child
+          padding-right: 0
+          border-right: none
+
   .page-catalog
     &__items
       grid-template-columns: repeat(3, 1fr)
