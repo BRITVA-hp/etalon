@@ -23,11 +23,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const scrollWidth = calcScroll();
 
   function modal(modal, modalActiveClass, triggers, modalClose) {
-    const triggers_ = document.querySelectorAll(triggers),
-      modal_ = document.querySelector(modal),
-      modalClose_ = document.querySelector(modalClose);
+    const triggers_ = document.querySelectorAll(triggers);
 
     if (triggers_.length > 0) {
+      const modal_ = document.querySelector(modal);
+      const modalClose_ = document.querySelector(modalClose);
+
       triggers_.forEach(item => {
         item.addEventListener('click', e => {
           e.preventDefault()
@@ -38,7 +39,9 @@ document.addEventListener('DOMContentLoaded', () => {
         });
       });
 
-      modalClose_.addEventListener('click', () => {
+      modalClose_.addEventListener('click', (e) => {
+        e.preventDefault()
+        e.stopPropagation()
         modal_.classList.remove(modalActiveClass);
         document.body.style.overflow = '';
         document.body.style.marginRight = '0px';

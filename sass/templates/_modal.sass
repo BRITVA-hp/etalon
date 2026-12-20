@@ -31,21 +31,171 @@
     &__dialog
         width: 100%
         max-width: 400px
-        background: var.$color-black
+        background: var.$color-white
+        border: 1px solid var.$color-blue
         border-radius: 5px
-        padding: 70px 10px 40px
         display: flex
         flex-direction: column
         align-items: center
-        gap: 40px
-        border: 1px solid var.$color-white
         position: relative
 
     &__close
         position: absolute
-        top: 20px
-        right: 20px
+        top: 24px
+        right: 24px
         background: none
         border: none
         padding: 0
         cursor: pointer
+        width: 12px
+        height: 12px
+
+        img
+            width: 100%
+            height: 100%
+            object-fit: contain
+            object-position: center
+
+    &__img
+        display: none
+
+    &__content
+        padding: 60px 20px 40px
+        position: relative
+
+    &__leaf
+        position: absolute
+        width: 50px
+        top: 10px
+        left: calc(50% + 50px)
+        pointer-events: none
+
+    &__item
+        display: flex
+        align-items: center
+        gap: 7px
+        padding: 7px 16px
+        border-radius: 15px
+        border: 1px solid var.$color-green
+        background: var.$color-green8
+        font-family: var.$font-roboto
+        font-weight: 700
+        font-size: 12px
+        line-height: 120%
+        text-transform: uppercase
+        color: var.$color-green2
+        max-width: max-content
+        margin-bottom: 10px
+
+        img
+            width: 15px
+
+    &__title
+        font-family: var.$font-roboto
+        font-weight: 700
+        font-size: 25px
+        line-height: 120%
+        letter-spacing: 0px
+        color: var.$color-black
+        margin-bottom: 20px
+
+    &__text
+        font-family: var.$font-roboto
+        font-weight: 400
+        font-size: 15px
+        line-height: 120%
+        letter-spacing: 0px
+        color: var.$color-black
+        margin-bottom: 16px
+
+    &__inputs
+        display: flex
+        flex-direction: column
+        gap: 15px
+        margin-bottom: 15px
+
+    &__socials
+        margin-bottom: 20px
+
+        &-title
+            font-family: var.$font-roboto
+            font-weight: 400
+            font-size: 15px
+            line-height: 120%
+            letter-spacing: 0px
+            color: var.$color-black
+            margin-bottom: 15px
+
+        &-row
+            display: flex
+            gap: 15px
+            flex-wrap: wrap
+
+        &-item
+            display: flex
+            align-items: center
+            gap: 10px
+            padding: 9px 20px
+            cursor: pointer
+            border: 1px solid var.$color-blue
+            border-radius: 5px
+            background: var.$color-white
+
+            &:has(.modal__socials-item-input:checked)
+                border-color: var.$color-green
+                background: var.$color-green8
+
+            &-input
+                display: none
+
+            &-text
+                font-family: var.$font-roboto
+                font-weight: 400
+                font-size: 15px
+                line-height: 120%
+                letter-spacing: 0px
+                color: var.$color-black
+
+    &__politics
+        margin-bottom: 15px
+
+    &__button
+        max-width: none
+        width: 100%
+
+    &__box
+        display: flex
+        flex-direction: column
+        margin-bottom: 20px
+
+    &__footer
+        padding-top: 20px
+        border-top: 1px solid var.$color-green9
+        width: 100%
+        display: flex
+        gap: 40px
+
+        &-item
+            display: flex
+            flex-direction: column
+            gap: 10px
+
+            &-icon
+                width: 30px
+                height: 30px
+                border-radius: 50%
+                background: var.$color-green9
+                display: flex
+                align-items: center
+                justify-content: center
+
+                img
+                    width: 15px
+
+            &-text
+                font-family: var.$font-roboto
+                font-weight: 400
+                font-size: 15px
+                line-height: 120%
+                letter-spacing: 0px
+                color: var.$color-black

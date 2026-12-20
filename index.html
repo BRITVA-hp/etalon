@@ -163,7 +163,7 @@
               <img src="img/main/smoke.webp" alt="smoke">
             </div>
           </div>
-          <button class="button main__button">
+          <button data-modal class="button main__button">
             <span class="button__content">
               <img src="img/buttons/consult.svg" alt="consult">
               <span class="button__text">Консультация специалиста</span>
@@ -364,7 +364,7 @@
         <div class="support__box">
           <h3 class="support__title section__title">Получить агрономическую поддержку</h3>
           <p class="support__text">Полезные советы по уходу за садом от агронома с 35-летним опытом</p>
-          <button class="button support__button">
+          <button data-modal class="button support__button">
             <span class="button__icon">
               <img src="img/buttons/support.svg" alt="support">
             </span>
@@ -880,7 +880,7 @@
               Мы берём на себя весь комплекс работ: ландшафтное проектирование, подбор растений, устройство газона, монтаж автополива, посадку крупномеров, агрономическое сопровождение и дальнейший уход за садом.
               Вам не придется искать разных подрядчиков и самостоятельно решать возникающие вопросы — всё необходимое для создания красивого и здорового сада вы получаете в одном месте.</p>
             <div class="feature__button-box">
-              <button class="button feature__button">
+              <button data-modal class="button feature__button">
                 <span class="button__icon">
                   <img src="img/buttons/support.svg" alt="support">
                 </span>
@@ -1345,6 +1345,80 @@
       <span class="navbar__link-text">Поиск</span>
     </a>
   </nav>
+
+  <div class="modal">
+    <div class="modal__container">
+      <div class="modal__dialog">
+        <div class="modal__img">
+          <img src="img/modal/img.webp" alt="modal">
+        </div>
+        <form action="#" class="modal__content">
+          <img class="modal__leaf" src="img/modal/leaf.png" alt="leaf">
+          <button class="modal__close">
+            <img src="img/close.svg" alt="close">
+          </button>
+          <div class="modal__item">
+            <img src="img/modal/leafs.svg" alt="leafs">
+            <span>профессиональная</span>
+          </div>
+          <h4 class="modal__title">Консультация специалиста</h4>
+          <p class="modal__text">Подберём растения, ответим на вопросы по посадке и уходу. Перезвоним в ближайшее время.</p>
+          <div class="modal__box">
+            <div class="modal__inputs">
+              <div class="input-group modal__input-group">
+                <img src="img/modal/name.svg" alt="name">
+                <input type="text" placeholder="Ваше имя" class="input modal__input" name="name">
+              </div>
+              <div class="input-group modal__input-group">
+                <img src="img/modal/tel.svg" alt="tel">
+                <input type="tel" placeholder="Телефон" class="input modal__input" name="tel">
+              </div>
+            </div>
+            <div class="modal__socials">
+              <p class="modal__socials-title">Выберите способ получения:</p>
+              <div class="modal__socials-row">
+                <label class="modal__socials-item">
+                  <input type="radio" class="modal__socials-item-input" name="socials" value="telegram">
+                  <img src="img/modal/tg.svg" alt="telegram">
+                  <span class="modal__socials-item-text">Telegram</span>
+                </label>
+                <label class="modal__socials-item">
+                  <input type="radio" class="modal__socials-item-input" name="socials" value="vk">
+                  <img src="img/modal/vk.svg" alt="vk">
+                  <span class="modal__socials-item-text">VK</span>
+                </label>
+              </div>
+            </div>
+            <label class="politics modal__politics">
+              <input type="checkbox" class="politics__input" name="politics">
+              <span class="politics__ok"></span>
+              <span class="politics__text">Согласен на обработку <a href="#">персональных данных</a></span>
+            </label>
+            <button class="button modal__button">
+              <span class="button__content">
+                <img src="img/buttons/consult.svg" alt="consult">
+                <span class="button__text">Консультация специалиста</span>
+              </span>
+            </button>
+          </div>
+          <div class="modal__footer">
+            <div class="modal__footer-item">
+              <div class="modal__footer-item-icon">
+                <img src="img/modal/check.svg" alt="check">
+              </div>
+              <span class="modal__footer-item-text">Быстрый ответ</span>
+            </div>
+            <div class="modal__footer-item">
+              <div class="modal__footer-item-icon">
+                <img src="img/modal/check.svg" alt="check">
+              </div>
+              <span class="modal__footer-item-text">Без спама и лишних звонков</span>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
 
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <script src="js/utils.js"></script>
