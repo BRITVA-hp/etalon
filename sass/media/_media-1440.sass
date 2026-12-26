@@ -996,41 +996,253 @@
         height: 20px
 
   .calendar
-    padding: 120px 20px 100px
+    padding: 100px 20px
+
+    &__modal
+      &-close
+        width: 20px
+        top: 36px
+        right: 36px
+
+      &-title
+        font-size: 45px
+        margin-bottom: 20px
+
+      &-list
+        gap: 15px
+
+        &-item
+          font-size: 18px
+
+      &-item
+        font-size: 15px
+        gap: 10px
+        padding: 10px 20px
+        border-radius: 21px
+        margin-bottom: 30px
+
+        svg
+          width: 20px
+          height: 20px
+
+      &-dialog
+        max-width: 1500px
+        padding: 60px
+        border-radius: 10px
+
+      &-list
+        max-width: 900px
+
+      &-bg
+        width: 100%
+        min-width: 0
+        height: 100%
+        object-fit: cover
+        object-position: bottom right
+
+    &__leafs
+      &--1
+        &.calendar__leafs--spring
+          width: 150px
+
+        &.calendar__leafs--summer
+          width: 142px
+
+        &.calendar__leafs--autumn
+          width: 130px
+
+        &.calendar__leafs--winter
+          width: 209px
+
+      &--2
+        &.calendar__leafs--spring
+          width: 295px
+
+        &.calendar__leafs--summer
+          width: 192px
+
+        &.calendar__leafs--autumn
+          width: 228px
+
+      &--3
+        &.calendar__leafs--spring
+          width: 185px
+
+        &.calendar__leafs--summer
+          width: 177px
+
+        &.calendar__leafs--autumn
+          width: 317px
+
+        &.calendar__leafs--winter
+          width: 222px
+
+      &--4
+        display: block
+        right: 0
+
+        &.calendar__leafs--spring
+          width: 116px
+          top: 320px
+
+        &.calendar__leafs--summer
+          width: 73px
+          top: 400px
+
+        &.calendar__leafs--autumn
+          width: 90px
+          top: 374px
+
+      &--5
+        display: block
+        left: 0
+
+        &.calendar__leafs--spring
+          width: 95px
+          top: 333px
+
+        &.calendar__leafs--summer
+          width: 58px
+          top: 305px
+
+        &.calendar__leafs--autumn
+          width: 48px
+          top: 432px
+
+    &__branch
+      right: calc(50% + 120px)
+      top: 60px
+
+      &.calendar__branch--spring
+        width: 203px
+
+      &.calendar__branch--summer
+        width: 222px
+
+      &.calendar__branch--autumn
+        width: 249px
+
+    &__leaf
+      &--1
+        top: 160px
+        left: calc(50% - 400px)
+
+        &.calendar__leaf--spring
+          width: 50px
+
+        &.calendar__leaf--summer
+          width: 55px
+
+        &.calendar__leaf--autumn
+          width: 75px
+
+      &--2
+        left: calc(50% - 300px)
+        top: 282px
+
+        &.calendar__leaf--spring
+          width: 45px
+
+        &.calendar__leaf--summer
+          width: 70px
+
+        &.calendar__leaf--autumn
+          width: 65px
+
+    &__months
+      &-arrow
+        display: none
+
+      &-current
+        display: flex
+        align-items: center
+        gap: 10px
+        padding: 10px 18px
+        font-family: var.$font-roboto
+        font-weight: 700
+        font-size: 14px
+        line-height: 120%
+        text-transform: uppercase
+        color: var.$color-black
+        max-width: 150px
+        background: var.$color-blue
+        border: 1px solid var.$color-green
+        border-radius: 10px
+        cursor: pointer
+
+        img
+          display: none
+
+      &-item
+        font-size: 18px
+
+      &-field
+        gap: 20px
+
+    &__interface
+      max-width: none
+      align-items: flex-end
 
     &__cards
-      &-field
-        gap: 20px 30px
-
       &-window
-        padding: 80px 0 20px
+        padding: 100px 0 50px
+
+      &-pagination
+        gap: 20px
+
+        &-button
+          width: 20px
+          height: 20px
+          border-radius: 5px
+
+      &-arrow
+        width: 60px
+        min-width: 60px
+        height: 60px
+
+        img
+          width: 13px
 
     &__card
       border-radius: 10px
-      padding: 40px
 
       &--active
         min-height: 450px
 
-      &-img
-        width: 300px
+      &-content
+        padding: 50px 20px 90px 40px
+        min-height: 500px
+
+      &-header
+        margin-bottom: 34px
+
+      &-button
+        font-size: 15px
+        padding: 8px 15px
+        border-radius: 17px
 
       &-title
-        font-size: 24px
-        margin-bottom: 20px
+        font-size: 25px
 
       &-list
         gap: 10px
-        margin-bottom: 20px
-        max-width: 450px
+        max-width: 282px
         
       &-item
         font-size: 18px
 
-    &__buttons
-      &::before
-        top: 86px
-        height: 2px
+      &-img
+        border-radius: 10px
+
+      &-link
+        font-size: 18px
+
+      &-actual
+        font-size: 18px
+        border-radius: 22px
+
+        img
+          width: 20px
 
     &__button
       &--active
@@ -1042,6 +1254,10 @@
             &-dot
               width: 15px
               height: 15px
+
+      &-border
+        top: 86px
+        height: 2px
 
       &:not(:first-child)
         .calendar__button-month:first-child
@@ -1095,6 +1311,41 @@
     &__text
       font-size: 20px
       max-width: 550px
+      margin-bottom: 50px
+
+    &__today
+      padding: 12px 50px 12px 20px
+      gap: 20px
+
+      &-icon
+        width: 48px
+
+      &-title
+        font-size: 15px
+
+      &-date
+        font-size: 30px
+
+      &-alert
+        left: calc(100% + 43px)
+        top: calc(100% + 10px)
+
+        &-text
+          font-size: 18px
+          width: 205px
+          transform: rotate(-10deg)
+
+        &-line
+          &--1
+            bottom: auto
+            top: -25px
+            left: -14px
+            width: 65px
+
+          &--2
+            width: 65px
+            bottom: -10px
+            left: -55px
 
   .support
     background: var.$color-white

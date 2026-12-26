@@ -386,121 +386,454 @@
     <!-- /.section support -->
 
     <section class="section calendar">
+
+      <img class="calendar__bg calendar__bg--spring" src="img/calendar/bg-spring.webp" alt="background">
+
+      <img class="calendar__leafs calendar__leafs--1 calendar__leafs--spring" src="img/calendar/leafs-spring-1.png" alt="leafs">
+      <img class="calendar__leafs calendar__leafs--2 calendar__leafs--spring" src="img/calendar/leafs-spring-2.png" alt="leafs">
+      <img class="calendar__leafs calendar__leafs--3 calendar__leafs--spring" src="img/calendar/leafs-spring-3.png" alt="leafs">
+      <img class="calendar__leafs calendar__leafs--4 calendar__leafs--spring" src="img/calendar/leafs-spring-4.png" alt="leafs">
+      <img class="calendar__leafs calendar__leafs--5 calendar__leafs--spring" src="img/calendar/leafs-spring-5.png" alt="leafs">
+
+      <img class="calendar__branch calendar__branch--spring" src="img/calendar/branch-spring.png" alt="branch">
+
+      <img class="calendar__leaf calendar__leaf--1 calendar__leaf--spring" src="img/calendar/leaf-spring-1.png" alt="leaf">
+      <img class="calendar__leaf calendar__leaf--2 calendar__leaf--spring" src="img/calendar/leaf-spring-2.png" alt="leaf">
+
       <div class="container calendar__container">
         <div class="calendar__row">
           <div class="calendar__box">
-            <h3 class="section__title calendar__title">Календарь работна участке</h3>
-            <p class="calendar__text">Подсказываем, что и когда делатьв саду, чтобы растения радовали Вас круглый год</p>
+            <h3 class="section__title calendar__title">Календарь работ на участке</h3>
+            <p class="calendar__text">Подсказываем, что и когда делать в саду, чтобы растения радовали Вас круглый год</p>
+
+            <div class="calendar__today calendar__today--spring">
+              <div class="calendar__today-icon">
+                <img src="img/calendar/today.svg" alt="today">
+              </div>
+              <div class="calendar__today-box">
+                <div class="calendar__today-title">Сегодня</div>
+                <div class="calendar__today-date">8 ноября</div>
+              </div>
+              <div class="calendar__today-alert">
+                <img class="calendar__today-alert-line calendar__today-alert-line--1" src="img/calendar/today-line-1.svg" alt="alert">
+                <img class="calendar__today-alert-line calendar__today-alert-line--2" src="img/calendar/today-line-2.svg" alt="alert">
+                <div class="calendar__today-alert-text">Самое время посмотреть график работ!</div>
+              </div>
+            </div>
           </div>
-          <div class="calendar__buttons">
-            <button class="calendar__button calendar__button--active" type="button" data-calendar-tab="spring">
-              <span class="calendar__button-img">
-                <img src="img/calendar/spring.svg" alt="spring">
-              </span>
-              <span class="calendar__button-marker-box">
-                <span class="calendar__button-marker">
-                  <span class="calendar__button-marker-dot"></span>
+          <div class="calendar__interface">
+            <div class="calendar__buttons">
+              <button class="calendar__button calendar__button--spring calendar__button--active">
+                <div class="calendar__button-border"></div>
+                <span class="calendar__button-img">
+                  <img src="img/calendar/spring.svg" alt="spring">
                 </span>
-              </span>
-              <span class="calendar__button-text">Весна</span>
-              <span class="calendar__button-scale">
-                <span class="calendar__button-month calendar__button-month--active">
-                  <span class="calendar__button-line calendar__button-line--large"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line calendar__button-line--medium"></span>
+                <span class="calendar__button-marker-box">
+                  <span class="calendar__button-marker">
+                    <span class="calendar__button-marker-dot"></span>
+                  </span>
                 </span>
-                <span class="calendar__button-month">
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line calendar__button-line--medium"></span>
+                <span class="calendar__button-text">Весна</span>
+                <span class="calendar__button-scale">
+                  <span class="calendar__button-month calendar__button-month--active">
+                    <span class="calendar__button-line calendar__button-line--large"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line calendar__button-line--medium"></span>
+                  </span>
+                  <span class="calendar__button-month">
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line calendar__button-line--medium"></span>
+                  </span>
+                  <span class="calendar__button-month">
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line calendar__button-line--large"></span>
+                  </span>
                 </span>
-                <span class="calendar__button-month">
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line calendar__button-line--large"></span>
+              </button>
+              <button class="calendar__button calendar__button--summer calendar__button--active">
+                <div class="calendar__button-border"></div>
+                <span class="calendar__button-img">
+                  <img src="img/calendar/summer.svg" alt="summer">
                 </span>
-              </span>
-            </button>
-            <button class="calendar__button" type="button" data-calendar-tab="summer">
-              <span class="calendar__button-img">
-                <img src="img/calendar/summer.svg" alt="summer">
-              </span>
-              <span class="calendar__button-marker-box">
-                <span class="calendar__button-marker">
-                  <span class="calendar__button-marker-dot"></span>
+                <span class="calendar__button-marker-box">
+                  <span class="calendar__button-marker">
+                    <span class="calendar__button-marker-dot"></span>
+                  </span>
                 </span>
-              </span>
-              <span class="calendar__button-text">Лето</span>
-              <span class="calendar__button-scale">
-                <span class="calendar__button-month">
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line calendar__button-line--medium"></span>
+                <span class="calendar__button-text">Лето</span>
+                <span class="calendar__button-scale">
+                  <span class="calendar__button-month">
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line calendar__button-line--medium"></span>
+                  </span>
+                  <span class="calendar__button-month">
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line calendar__button-line--medium"></span>
+                  </span>
+                  <span class="calendar__button-month">
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line calendar__button-line--large"></span>
+                  </span>
                 </span>
-                <span class="calendar__button-month">
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line calendar__button-line--medium"></span>
+              </button>
+              <button class="calendar__button calendar__button--autumn calendar__button--active">
+                <div class="calendar__button-border"></div>
+                <span class="calendar__button-img">
+                  <img src="img/calendar/autumn.svg" alt="autumn">
                 </span>
-                <span class="calendar__button-month">
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line calendar__button-line--large"></span>
+                <span class="calendar__button-marker-box">
+                  <span class="calendar__button-marker">
+                    <span class="calendar__button-marker-dot"></span>
+                  </span>
                 </span>
-              </span>
-            </button>
-            <button class="calendar__button" type="button" data-calendar-tab="autumn">
-              <span class="calendar__button-img">
-                <img src="img/calendar/autumn.svg" alt="autumn">
-              </span>
-              <span class="calendar__button-marker-box">
-                <span class="calendar__button-marker">
-                  <span class="calendar__button-marker-dot"></span>
+                <span class="calendar__button-text">Осень</span>
+                <span class="calendar__button-scale">
+                  <span class="calendar__button-month">
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line calendar__button-line--medium"></span>
+                  </span>
+                  <span class="calendar__button-month">
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line calendar__button-line--medium"></span>
+                  </span>
+                  <span class="calendar__button-month">
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line calendar__button-line--large"></span>
+                  </span>
                 </span>
-              </span>
-              <span class="calendar__button-text">Осень</span>
-              <span class="calendar__button-scale">
-                <span class="calendar__button-month">
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line calendar__button-line--medium"></span>
+              </button>
+              <button class="calendar__button calendar__button--winter calendar__button--active">
+                <div class="calendar__button-border"></div>
+                <span class="calendar__button-img">
+                  <img src="img/calendar/winter.svg" alt="winter">
                 </span>
-                <span class="calendar__button-month">
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line calendar__button-line--medium"></span>
+                <span class="calendar__button-marker-box">
+                  <span class="calendar__button-marker">
+                    <span class="calendar__button-marker-dot"></span>
+                  </span>
                 </span>
-                <span class="calendar__button-month">
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line"></span>
-                  <span class="calendar__button-line calendar__button-line--large"></span>
+                <span class="calendar__button-text">Зима</span>
+                <span class="calendar__button-scale">
+                  <span class="calendar__button-month">
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line calendar__button-line--medium"></span>
+                  </span>
+                  <span class="calendar__button-month">
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line calendar__button-line--medium"></span>
+                  </span>
+                  <span class="calendar__button-month">
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line"></span>
+                    <span class="calendar__button-line calendar__button-line--large"></span>
+                  </span>
                 </span>
-              </span>
-            </button>
+              </button>
+            </div>
+            <div class="calendar__months calendar__months--spring">
+              <button class="calendar__months-arrow calendar__months-arrow--prev">
+                <img src="img/calendar/chevron-left.svg" alt="chevron-left">
+              </button>
+              <div class="calendar__months-window swiper">
+                <div class="calendar__months-field swiper-wrapper">
+                  <div class="calendar__months-item swiper-slide">янв</div>
+                  <div class="calendar__months-item swiper-slide">фев</div>
+                  <div class="calendar__months-item swiper-slide calendar__months-item--active">мар</div>
+                  <div class="calendar__months-item swiper-slide">апр</div>
+                  <div class="calendar__months-item swiper-slide">май</div>
+                  <div class="calendar__months-item swiper-slide">июн</div>
+                  <div class="calendar__months-item swiper-slide">июл</div>
+                  <div class="calendar__months-item swiper-slide">авг</div>
+                  <div class="calendar__months-item swiper-slide">сен</div>
+                  <div class="calendar__months-item swiper-slide">окт</div>
+                  <div class="calendar__months-item swiper-slide">ноя</div>
+                  <div class="calendar__months-item swiper-slide">дек</div>
+                </div>
+              </div>
+              <button class="calendar__months-arrow calendar__months-arrow--next">
+                <img src="img/calendar/chevron-right.svg" alt="chevron-right">
+              </button>
+              <button class="calendar__months-current">
+                <img src="img/calendar/target.svg" alt="target">
+                <span>К текущему месяцу</span>
+              </button>
+            </div>
           </div>
         </div>
-        <div class="calendar__cards calendar__cards--spring" data-calendar-cards>
-          <div class="calendar__cards-window swiper">
-            <div class="calendar__cards-field swiper-wrapper"></div>
+        <div class="calendar__cards">
+          <div class="calendar__cards-row">
+            <button class="calendar__cards-arrow calendar__cards-arrow--left">
+              <img src="img/calendar/chevron-left.svg" alt="chevron-left">
+            </button>
+            <div class="calendar__cards-window swiper">
+              <div class="calendar__cards-field swiper-wrapper">
+                <div class="calendar__card calendar__card--winter swiper-slide">
+                  <div class="calendar__card-content">
+                    <div class="calendar__card-box">
+                      <div class="calendar__card-header">
+                        <div class="calendar__card-title">январь</div>
+                      </div>
+                      <ul class="calendar__card-list">
+                        <li class="calendar__card-item">Пока сад отдыхает, строим планы на весну</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <img class="calendar__card-img" src="img/calendar/card-winter.webp" alt="winter">
+                </div>
+                <div class="calendar__card calendar__card--winter swiper-slide">
+                  <div class="calendar__card-content">
+                    <div class="calendar__card-box">
+                      <div class="calendar__card-header">
+                        <div class="calendar__card-title">февраль</div>
+                        <button class="calendar__card-button calendar__card-button--prev">Предыдущий месяц</button>
+                      </div>
+                      <ul class="calendar__card-list">
+                        <li class="calendar__card-item">Пока сад отдыхает, строим планы на весну</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <img class="calendar__card-img" src="img/calendar/card-winter.webp" alt="winter">
+                </div>
+                <div class="calendar__card calendar__card--actual calendar__card--spring swiper-slide">
+                  <div class="calendar__card-actual">
+                    <img src="img/calendar/flame.svg" alt="flame">
+                    <span>Актуально сейчас!</span>
+                  </div>
+                  <div class="calendar__card-content">
+                    <div class="calendar__card-box">
+                      <div class="calendar__card-header">
+                        <div class="calendar__card-title">март</div>
+                      </div>
+                      <ul class="calendar__card-list">
+                        <li class="calendar__card-item">Обрезка растений</li>
+                        <li class="calendar__card-item">Снятие укрытий с плохо зимующих растений</li>
+                      </ul>
+                    </div>
+                    <a href="#" class="calendar__card-link">
+                      <span>Подробнее</span>
+                      <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0 5.52295V6.27295H25V5.52295V4.77295H0V5.52295ZM25.5303 6.05328C25.8232 5.76039 25.8232 5.28551 25.5303 4.99262L20.7574 0.219648C20.4645 -0.073245 19.9896 -0.073245 19.6967 0.219648C19.4038 0.512542 19.4038 0.987415 19.6967 1.28031L23.9393 5.52295L19.6967 9.76559C19.4038 10.0585 19.4038 10.5334 19.6967 10.8263C19.9896 11.1191 20.4645 11.1191 20.7574 10.8263L25.5303 6.05328Z" />
+                      </svg>                      
+                    </a>
+                  </div>
+                  <img class="calendar__card-img" src="img/calendar/card-march.webp" alt="march">
+                </div>
+                <div class="calendar__card calendar__card--spring swiper-slide">
+                  <div class="calendar__card-content">
+                    <div class="calendar__card-box">
+                      <div class="calendar__card-header">
+                        <div class="calendar__card-title">Апрель</div>
+                        <button class="calendar__card-button calendar__card-button--next">Следующий месяц</button>
+                      </div>
+                      <ul class="calendar__card-list">
+                        <li class="calendar__card-item">Обрезка растений, снятие укрытия с растений, не зимующих в нашей зоне без укрытия</li>
+                        <li class="calendar__card-item">Обработка лиственных по «спящим почкам» 3%-м раствором бордоской жидкости</li>
+                        <li class="calendar__card-item">Полив хвойных</li>
+                      </ul>
+                    </div>
+                    <a href="#" class="calendar__card-link">
+                      <span>Подробнее</span>
+                      <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0 5.52295V6.27295H25V5.52295V4.77295H0V5.52295ZM25.5303 6.05328C25.8232 5.76039 25.8232 5.28551 25.5303 4.99262L20.7574 0.219648C20.4645 -0.073245 19.9896 -0.073245 19.6967 0.219648C19.4038 0.512542 19.4038 0.987415 19.6967 1.28031L23.9393 5.52295L19.6967 9.76559C19.4038 10.0585 19.4038 10.5334 19.6967 10.8263C19.9896 11.1191 20.4645 11.1191 20.7574 10.8263L25.5303 6.05328Z" />
+                      </svg>
+                    </a>
+                  </div>
+                  <img class="calendar__card-img" src="img/calendar/card-april.webp" alt="april">
+                </div>
+                <div class="calendar__card calendar__card--spring swiper-slide">
+                  <div class="calendar__card-content">
+                    <div class="calendar__card-box">
+                      <div class="calendar__card-header">
+                        <div class="calendar__card-title">май</div>
+                      </div>
+                      <ul class="calendar__card-list">
+                        <li class="calendar__card-item">Обрезать кустарники, которые отцвели</li>
+                        <li class="calendar__card-item">Вычесать все сухие растительные остатки на газоне</li>
+                        <li class="calendar__card-item">Сделать аэрацию газона, лучше садовыми вилами на глубину 10–15 см</li>
+                      </ul>
+                    </div>
+                    <a href="#" class="calendar__card-link">
+                      <span>Подробнее</span>
+                      <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0 5.52295V6.27295H25V5.52295V4.77295H0V5.52295ZM25.5303 6.05328C25.8232 5.76039 25.8232 5.28551 25.5303 4.99262L20.7574 0.219648C20.4645 -0.073245 19.9896 -0.073245 19.6967 0.219648C19.4038 0.512542 19.4038 0.987415 19.6967 1.28031L23.9393 5.52295L19.6967 9.76559C19.4038 10.0585 19.4038 10.5334 19.6967 10.8263C19.9896 11.1191 20.4645 11.1191 20.7574 10.8263L25.5303 6.05328Z" />
+                      </svg>
+                    </a>
+                  </div>
+                  <img class="calendar__card-img" src="img/calendar/card-may.webp" alt="may">
+                </div>
+                <div class="calendar__card calendar__card--summer swiper-slide">
+                  <div class="calendar__card-content">
+                    <div class="calendar__card-box">
+                      <div class="calendar__card-header">
+                        <div class="calendar__card-title">июнь</div>
+                      </div>
+                      <ul class="calendar__card-list">
+                        <li class="calendar__card-item">Обрезать кустарники, которые отцвели, например сирень</li>
+                        <li class="calendar__card-item">Провести нормировку молодых побегов у малины, оставив 8–10 самых лучших побегов на один погонный метр ряда</li>
+                      </ul>
+                    </div>
+                    <a href="#" class="calendar__card-link">
+                      <span>Подробнее</span>
+                      <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0 5.52295V6.27295H25V5.52295V4.77295H0V5.52295ZM25.5303 6.05328C25.8232 5.76039 25.8232 5.28551 25.5303 4.99262L20.7574 0.219648C20.4645 -0.073245 19.9896 -0.073245 19.6967 0.219648C19.4038 0.512542 19.4038 0.987415 19.6967 1.28031L23.9393 5.52295L19.6967 9.76559C19.4038 10.0585 19.4038 10.5334 19.6967 10.8263C19.9896 11.1191 20.4645 11.1191 20.7574 10.8263L25.5303 6.05328Z" />
+                      </svg>
+                    </a>
+                  </div>
+                  <img class="calendar__card-img" src="img/calendar/card-june.webp" alt="june">
+                </div>
+                <div class="calendar__card calendar__card--summer swiper-slide">
+                  <div class="calendar__card-content">
+                    <div class="calendar__card-box">
+                      <div class="calendar__card-header">
+                        <div class="calendar__card-title">июль</div>
+                      </div>
+                      <ul class="calendar__card-list">
+                        <li class="calendar__card-item">В июле продолжаются работы по поддержанию оптимальной влажности почвы — поливы</li>
+                        <li class="calendar__card-item">Обязательно проводится рыхление</li>
+                        <li class="calendar__card-item">Борьба с сорными растениями, болезнями и вредителями</li>
+                        <li class="calendar__card-item">Сбор и переработка урожая</li>
+                      </ul>
+                    </div>
+                    <a href="#" class="calendar__card-link">
+                      <span>Подробнее</span>
+                      <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0 5.52295V6.27295H25V5.52295V4.77295H0V5.52295ZM25.5303 6.05328C25.8232 5.76039 25.8232 5.28551 25.5303 4.99262L20.7574 0.219648C20.4645 -0.073245 19.9896 -0.073245 19.6967 0.219648C19.4038 0.512542 19.4038 0.987415 19.6967 1.28031L23.9393 5.52295L19.6967 9.76559C19.4038 10.0585 19.4038 10.5334 19.6967 10.8263C19.9896 11.1191 20.4645 11.1191 20.7574 10.8263L25.5303 6.05328Z" />
+                      </svg>
+                    </a>
+                  </div>
+                  <img class="calendar__card-img" src="img/calendar/card-july.webp" alt="july">
+                </div>
+                <div class="calendar__card calendar__card--summer swiper-slide">
+                  <div class="calendar__card-content">
+                    <div class="calendar__card-box">
+                      <div class="calendar__card-header">
+                        <div class="calendar__card-title">август</div>
+                      </div>
+                      <ul class="calendar__card-list">
+                        <li class="calendar__card-item">Рыхление</li>
+                        <li class="calendar__card-item">Сбор и переработка урожая</li>
+                        <li class="calendar__card-item">Удаление усов на грядках садовой земляники и закладка новых плантаций</li>
+                        <li class="calendar__card-item">Санитарная и декоративная обрезка кустарников</li>
+                      </ul>
+                    </div>
+                    <a href="#" class="calendar__card-link">
+                      <span>Подробнее</span>
+                      <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0 5.52295V6.27295H25V5.52295V4.77295H0V5.52295ZM25.5303 6.05328C25.8232 5.76039 25.8232 5.28551 25.5303 4.99262L20.7574 0.219648C20.4645 -0.073245 19.9896 -0.073245 19.6967 0.219648C19.4038 0.512542 19.4038 0.987415 19.6967 1.28031L23.9393 5.52295L19.6967 9.76559C19.4038 10.0585 19.4038 10.5334 19.6967 10.8263C19.9896 11.1191 20.4645 11.1191 20.7574 10.8263L25.5303 6.05328Z" />
+                      </svg>
+                    </a>
+                  </div>
+                  <img class="calendar__card-img" src="img/calendar/card-august.webp" alt="august">
+                </div>
+                <div class="calendar__card calendar__card--autumn swiper-slide">
+                  <div class="calendar__card-content">
+                    <div class="calendar__card-box">
+                      <div class="calendar__card-header">
+                        <div class="calendar__card-title">сентябрь</div>
+                      </div>
+                      <ul class="calendar__card-list">
+                        <li class="calendar__card-item">Ограничить полив деревьев и кустарников, особенно активно растущих, кроме растений, высаженных в текущем вегетационном периоде</li>
+                        <li class="calendar__card-item">Сбор урожая</li>
+                        <li class="calendar__card-item">Черенкование смородины</li>
+                      </ul>
+                    </div>
+                    <a href="#" class="calendar__card-link">
+                      <span>Подробнее</span>
+                      <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0 5.52295V6.27295H25V5.52295V4.77295H0V5.52295ZM25.5303 6.05328C25.8232 5.76039 25.8232 5.28551 25.5303 4.99262L20.7574 0.219648C20.4645 -0.073245 19.9896 -0.073245 19.6967 0.219648C19.4038 0.512542 19.4038 0.987415 19.6967 1.28031L23.9393 5.52295L19.6967 9.76559C19.4038 10.0585 19.4038 10.5334 19.6967 10.8263C19.9896 11.1191 20.4645 11.1191 20.7574 10.8263L25.5303 6.05328Z" />
+                      </svg>
+                    </a>
+                  </div>
+                  <img class="calendar__card-img" src="img/calendar/card-september.webp" alt="september">
+                </div>
+                <div class="calendar__card calendar__card--autumn swiper-slide">
+                  <div class="calendar__card-content">
+                    <div class="calendar__card-box">
+                      <div class="calendar__card-header">
+                        <div class="calendar__card-title">октябрь</div>
+                      </div>
+                      <ul class="calendar__card-list">
+                        <li class="calendar__card-item">Уборка растительных остатков: опавших листьев, неснятых и опавших плодов</li>
+                        <li class="calendar__card-item">Удаление сорных растений</li>
+                        <li class="calendar__card-item">Внесение органических удобрений в приствольные круги деревьев и кустарников, на площади будущего огорода или газона и в другие зоны</li>
+                      </ul>
+                    </div>
+                    <a href="#" class="calendar__card-link">
+                      <span>Подробнее</span>
+                      <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0 5.52295V6.27295H25V5.52295V4.77295H0V5.52295ZM25.5303 6.05328C25.8232 5.76039 25.8232 5.28551 25.5303 4.99262L20.7574 0.219648C20.4645 -0.073245 19.9896 -0.073245 19.6967 0.219648C19.4038 0.512542 19.4038 0.987415 19.6967 1.28031L23.9393 5.52295L19.6967 9.76559C19.4038 10.0585 19.4038 10.5334 19.6967 10.8263C19.9896 11.1191 20.4645 11.1191 20.7574 10.8263L25.5303 6.05328Z" />
+                      </svg>
+                    </a>
+                  </div>
+                  <img class="calendar__card-img" src="img/calendar/card-october.webp" alt="october">
+                </div>
+                <div class="calendar__card calendar__card--autumn swiper-slide">
+                  <div class="calendar__card-content">
+                    <div class="calendar__card-box">
+                      <div class="calendar__card-header">
+                        <div class="calendar__card-title">ноябрь</div>
+                      </div>
+                      <ul class="calendar__card-list">
+                        <li class="calendar__card-item">Обработка хвойных растений антииспарителем</li>
+                        <li class="calendar__card-item">Укрытие растений, не зимующих в нашей зоне без дополнительной защиты</li>
+                        <li class="calendar__card-item">Мероприятия по защите растений от мышевидных грызунов</li>
+                      </ul>
+                    </div>
+                    <a href="#" class="calendar__card-link">
+                      <span>Подробнее</span>
+                      <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0 5.52295V6.27295H25V5.52295V4.77295H0V5.52295ZM25.5303 6.05328C25.8232 5.76039 25.8232 5.28551 25.5303 4.99262L20.7574 0.219648C20.4645 -0.073245 19.9896 -0.073245 19.6967 0.219648C19.4038 0.512542 19.4038 0.987415 19.6967 1.28031L23.9393 5.52295L19.6967 9.76559C19.4038 10.0585 19.4038 10.5334 19.6967 10.8263C19.9896 11.1191 20.4645 11.1191 20.7574 10.8263L25.5303 6.05328Z" />
+                      </svg>
+                    </a>
+                  </div>
+                  <img class="calendar__card-img" src="img/calendar/card-november.webp" alt="november">
+                </div>
+                <div class="calendar__card calendar__card--winter swiper-slide">
+                  <div class="calendar__card-content">
+                    <div class="calendar__card-box">
+                      <div class="calendar__card-header">
+                        <div class="calendar__card-title">декабрь</div>
+                      </div>
+                      <ul class="calendar__card-list">
+                        <li class="calendar__card-item">Пока сад отдыхает, строим планы на весну</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <img class="calendar__card-img" src="img/calendar/card-winter.webp" alt="winter">
+                </div>
+              </div>
+            </div>
+            <button class="calendar__cards-arrow calendar__cards-arrow--right">
+              <img src="img/calendar/chevron-right.svg" alt="chevron-right">
+            </button>
+          </div>
+          <div class="calendar__cards-pagination calendar__cards-pagination--spring">
+            <button class="calendar__cards-pagination-button calendar__cards-pagination-button--active"></button>
+            <button class="calendar__cards-pagination-button"></button>
+            <button class="calendar__cards-pagination-button"></button>
           </div>
         </div>
       </div>
@@ -1416,6 +1749,54 @@
             </div>
           </div>
         </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="calendar__modal calendar__modal--spring">
+    <div class="calendar__modal-container">
+      <div class="calendar__modal-dialog">
+
+        <img class="calendar__modal-bg" src="img/calendar/modal-bg-march.webp" alt="modal-bg">
+
+        <button class="calendar__modal-close">
+          <img src="img/close.svg" alt="close">
+        </button>
+        <div class="calendar__modal-content">
+          <div class="calendar__modal-item">
+            <svg width="21" height="20" viewBox="0 0 21 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20.4873 7.36573C20.1094 7.36573 19.8645 7.33982 19.6291 7.36573C18.5457 7.48565 17.582 7.35786 16.732 7.24506C15.3882 7.06671 14.1196 6.89827 12.9688 7.81656C11.8667 8.69624 11.3307 10.1301 11.443 11.8712C10.7237 12.6241 10.1094 13.4562 9.60662 14.3583C8.3019 11.8647 6.63912 11.9382 6.63912 11.9382C6.9619 12.076 8.13777 10.6094 8.27535 10.2869C9.41226 7.86776 9.26707 4.88231 5.38365 3.66524C4.20863 3.22419 3.14831 2.82189 2.46858 1.78241C2.17145 1.39014 0.948445 -0.372584 0.948445 0.0711959C0.948445 0.514976 0.728147 1.47639 0.728147 1.47639C0.728147 1.47639 0.0965563 4.85093 0.0623854 5.76135C-0.299521 10.2226 0.801951 13.4724 6.31998 12.3739C8.25019 13.8083 9.65654 16.5789 9.25055 19.2961C9.17167 20.1275 10.3901 20.2782 10.512 19.4464C10.6559 18.2407 10.5617 17.0633 10.2387 15.941C10.9071 13.3609 12.0525 12.7749 12.0525 12.7749L11.443 11.8712C11.3167 12.1984 13.0193 13.7496 13.3465 13.876C14.0344 14.1415 14.6238 14.2338 15.1113 14.2338C15.7499 14.2338 16.2135 14.075 16.4933 13.9391C17.2168 13.5871 17.5733 13.0645 18.6666 11.1562C19.2076 10.2121 19.7431 9.25085 20.2577 8.29902C20.3702 8.09107 20.4873 7.67788 20.4873 7.36573Z" fill="#861057"/>
+            </svg>
+            <span>календарь работ</span>                  
+          </div>
+          <div class="calendar__modal-title">март</div>
+          <ul class="calendar__modal-list">
+            <li class="calendar__modal-list-item">Обрезать кустарники, которые отцвели</li>
+            <li class="calendar__modal-list-item">Вычесать все сухие растительные остатки на газоне</li>
+            <li class="calendar__modal-list-item">Внести азотные удобрения в почву в приствольные круги декоративных и плодовых культур. Правильно это делать на основании результатов анализа почвы</li>
+            <li class="calendar__modal-list-item">Обрезать кустарники, которые отцвели</li>
+            <li class="calendar__modal-list-item">Вычесать все сухие растительные остатки на газоне</li>
+            <li class="calendar__modal-list-item">Внести азотные удобрения в почву в приствольные круги декоративных и плодовых культур. Правильно это делать на основании результатов анализа почвы</li>
+            <li class="calendar__modal-list-item">Обрезать кустарники, которые отцвели</li>
+            <li class="calendar__modal-list-item">Вычесать все сухие растительные остатки на газоне</li>
+            <li class="calendar__modal-list-item">Внести азотные удобрения в почву в приствольные круги декоративных и плодовых культур. Правильно это делать на основании результатов анализа почвы</li>
+            <li class="calendar__modal-list-item">Обрезать кустарники, которые отцвели</li>
+            <li class="calendar__modal-list-item">Вычесать все сухие растительные остатки на газоне</li>
+            <li class="calendar__modal-list-item">Внести азотные удобрения в почву в приствольные круги декоративных и плодовых культур. Правильно это делать на основании результатов анализа почвы</li>
+            <li class="calendar__modal-list-item">Обрезать кустарники, которые отцвели</li>
+            <li class="calendar__modal-list-item">Вычесать все сухие растительные остатки на газоне</li>
+            <li class="calendar__modal-list-item">Внести азотные удобрения в почву в приствольные круги декоративных и плодовых культур. Правильно это делать на основании результатов анализа почвы</li>
+            <li class="calendar__modal-list-item">Обрезать кустарники, которые отцвели</li>
+            <li class="calendar__modal-list-item">Вычесать все сухие растительные остатки на газоне</li>
+            <li class="calendar__modal-list-item">Внести азотные удобрения в почву в приствольные круги декоративных и плодовых культур. Правильно это делать на основании результатов анализа почвы</li>
+            <li class="calendar__modal-list-item">Обрезать кустарники, которые отцвели</li>
+            <li class="calendar__modal-list-item">Вычесать все сухие растительные остатки на газоне</li>
+            <li class="calendar__modal-list-item">Внести азотные удобрения в почву в приствольные круги декоративных и плодовых культур. Правильно это делать на основании результатов анализа почвы</li>
+            <li class="calendar__modal-list-item">Обрезать кустарники, которые отцвели</li>
+            <li class="calendar__modal-list-item">Вычесать все сухие растительные остатки на газоне</li>
+            <li class="calendar__modal-list-item">Внести азотные удобрения в почву в приствольные круги декоративных и плодовых культур. Правильно это делать на основании результатов анализа почвы</li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
