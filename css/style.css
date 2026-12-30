@@ -562,132 +562,132 @@ body {
 }
 @keyframes noise-anim {
   0% {
-    clip: rect(92px, 9999px, 97px, 0);
+    clip: rect(70px, 9999px, 71px, 0);
   }
   5% {
-    clip: rect(91px, 9999px, 2px, 0);
+    clip: rect(46px, 9999px, 78px, 0);
   }
   10% {
-    clip: rect(35px, 9999px, 61px, 0);
+    clip: rect(74px, 9999px, 12px, 0);
   }
   15% {
-    clip: rect(77px, 9999px, 40px, 0);
+    clip: rect(18px, 9999px, 18px, 0);
   }
   20% {
-    clip: rect(26px, 9999px, 78px, 0);
+    clip: rect(91px, 9999px, 3px, 0);
   }
   25% {
-    clip: rect(53px, 9999px, 11px, 0);
+    clip: rect(35px, 9999px, 90px, 0);
   }
   30% {
-    clip: rect(82px, 9999px, 40px, 0);
+    clip: rect(98px, 9999px, 34px, 0);
   }
   35% {
-    clip: rect(18px, 9999px, 10px, 0);
+    clip: rect(74px, 9999px, 57px, 0);
   }
   40% {
-    clip: rect(48px, 9999px, 17px, 0);
+    clip: rect(51px, 9999px, 60px, 0);
   }
   45% {
-    clip: rect(83px, 9999px, 28px, 0);
+    clip: rect(47px, 9999px, 71px, 0);
   }
   50% {
-    clip: rect(94px, 9999px, 34px, 0);
+    clip: rect(18px, 9999px, 68px, 0);
   }
   55% {
-    clip: rect(54px, 9999px, 5px, 0);
+    clip: rect(100px, 9999px, 48px, 0);
   }
   60% {
-    clip: rect(59px, 9999px, 81px, 0);
+    clip: rect(31px, 9999px, 27px, 0);
   }
   65% {
-    clip: rect(25px, 9999px, 10px, 0);
+    clip: rect(71px, 9999px, 96px, 0);
   }
   70% {
-    clip: rect(95px, 9999px, 94px, 0);
+    clip: rect(85px, 9999px, 23px, 0);
   }
   75% {
-    clip: rect(79px, 9999px, 78px, 0);
+    clip: rect(83px, 9999px, 24px, 0);
   }
   80% {
-    clip: rect(39px, 9999px, 12px, 0);
+    clip: rect(57px, 9999px, 16px, 0);
   }
   85% {
-    clip: rect(25px, 9999px, 11px, 0);
+    clip: rect(60px, 9999px, 11px, 0);
   }
   90% {
-    clip: rect(98px, 9999px, 28px, 0);
+    clip: rect(69px, 9999px, 66px, 0);
   }
   95% {
-    clip: rect(28px, 9999px, 18px, 0);
+    clip: rect(46px, 9999px, 88px, 0);
   }
   100% {
-    clip: rect(4px, 9999px, 22px, 0);
+    clip: rect(99px, 9999px, 46px, 0);
   }
 }
 @keyframes noise-anim-2 {
   0% {
-    clip: rect(38px, 9999px, 17px, 0);
+    clip: rect(9px, 9999px, 58px, 0);
   }
   5% {
-    clip: rect(41px, 9999px, 66px, 0);
+    clip: rect(81px, 9999px, 93px, 0);
   }
   10% {
-    clip: rect(4px, 9999px, 67px, 0);
+    clip: rect(59px, 9999px, 53px, 0);
   }
   15% {
-    clip: rect(14px, 9999px, 22px, 0);
+    clip: rect(26px, 9999px, 98px, 0);
   }
   20% {
-    clip: rect(39px, 9999px, 7px, 0);
+    clip: rect(97px, 9999px, 74px, 0);
   }
   25% {
-    clip: rect(86px, 9999px, 73px, 0);
+    clip: rect(18px, 9999px, 99px, 0);
   }
   30% {
-    clip: rect(60px, 9999px, 62px, 0);
+    clip: rect(44px, 9999px, 55px, 0);
   }
   35% {
-    clip: rect(33px, 9999px, 66px, 0);
+    clip: rect(86px, 9999px, 41px, 0);
   }
   40% {
-    clip: rect(28px, 9999px, 45px, 0);
+    clip: rect(78px, 9999px, 78px, 0);
   }
   45% {
-    clip: rect(41px, 9999px, 44px, 0);
+    clip: rect(55px, 9999px, 43px, 0);
   }
   50% {
-    clip: rect(52px, 9999px, 64px, 0);
+    clip: rect(51px, 9999px, 99px, 0);
   }
   55% {
-    clip: rect(96px, 9999px, 5px, 0);
+    clip: rect(100px, 9999px, 79px, 0);
   }
   60% {
-    clip: rect(55px, 9999px, 26px, 0);
+    clip: rect(22px, 9999px, 91px, 0);
   }
   65% {
-    clip: rect(49px, 9999px, 30px, 0);
+    clip: rect(71px, 9999px, 16px, 0);
   }
   70% {
-    clip: rect(30px, 9999px, 57px, 0);
+    clip: rect(61px, 9999px, 75px, 0);
   }
   75% {
-    clip: rect(94px, 9999px, 20px, 0);
+    clip: rect(60px, 9999px, 90px, 0);
   }
   80% {
-    clip: rect(33px, 9999px, 59px, 0);
+    clip: rect(84px, 9999px, 3px, 0);
   }
   85% {
-    clip: rect(29px, 9999px, 95px, 0);
+    clip: rect(75px, 9999px, 72px, 0);
   }
   90% {
-    clip: rect(67px, 9999px, 49px, 0);
+    clip: rect(22px, 9999px, 5px, 0);
   }
   95% {
-    clip: rect(62px, 9999px, 66px, 0);
+    clip: rect(3px, 9999px, 1px, 0);
   }
   100% {
-    clip: rect(14px, 9999px, 96px, 0);
+    clip: rect(8px, 9999px, 35px, 0);
   }
 }
 @keyframes pulse {
@@ -740,9 +740,19 @@ body {
 .breadcrumbs__link {
   color: inherit;
   text-decoration: none;
+  max-width: 180px;
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 .breadcrumbs__current {
   text-decoration: underline;
+  max-width: 180px;
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .more {
@@ -4266,6 +4276,210 @@ body {
   margin: 45px auto 0;
 }
 
+.page-article {
+  padding: 40px 10px 50px;
+}
+.page-article__container {
+  padding: 50px 20px;
+  box-shadow: 0 5px 10px rgba(26, 46, 26, 0.1);
+  background: #fff;
+}
+.page-article__title {
+  text-align: left;
+  margin-bottom: 15px;
+}
+.page-article__subtitle {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 130%;
+  color: #151515;
+  margin-bottom: 45px;
+}
+.page-article__img {
+  width: 100%;
+  aspect-ratio: 1.32;
+  margin-bottom: 30px;
+  border-radius: 7px;
+  overflow: hidden;
+  position: relative;
+}
+.page-article__img img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+  object-fit: cover;
+  -o-object-position: center;
+  object-position: center;
+}
+.page-article__content p {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 120%;
+  color: #151515;
+  margin-bottom: 15px;
+}
+.page-article__content p b {
+  font-weight: 700;
+}
+.page-article__content ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin-bottom: 10px;
+}
+.page-article__content ul li {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 120%;
+  color: #151515;
+}
+.page-article__content h5 {
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 120%;
+  color: #151515;
+  margin-bottom: 10px;
+}
+.page-article__video {
+  width: 100%;
+  aspect-ratio: 1.32;
+  margin-bottom: 30px;
+  border-radius: 7px;
+  overflow: hidden;
+  position: relative;
+}
+.page-article__video video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+  object-fit: cover;
+  -o-object-position: center;
+  object-position: center;
+  z-index: 1;
+}
+.page-article__video-play {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60px;
+  height: 60px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+}
+.page-article__video-controls {
+  position: absolute;
+  z-index: 4;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.72) 100%);
+}
+.page-article__video-toggle {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.page-article__video-toggle-play {
+  display: block;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 7px 0 7px 12px;
+  border-color: transparent transparent transparent #fff;
+  margin-left: 2px;
+}
+.page-article__video-toggle-pause {
+  display: none;
+  width: 12px;
+  height: 14px;
+  background: linear-gradient(90deg, #fff 0 4px, transparent 4px 8px, #fff 8px 12px);
+}
+.page-article__video-progress {
+  flex: 1;
+  min-width: 0;
+  height: 6px;
+  cursor: pointer;
+  accent-color: #fff;
+  background: rgba(255, 255, 255, 0.35);
+}
+.page-article__video-time {
+  flex-shrink: 0;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1;
+  color: #fff;
+  white-space: nowrap;
+}
+.page-article__video-mute, .page-article__video-fullscreen {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.page-article__video-icon-muted {
+  display: none;
+}
+.page-article__video-volume {
+  flex-shrink: 0;
+  width: 64px;
+  height: 6px;
+  cursor: pointer;
+  accent-color: #fff;
+  background: rgba(255, 255, 255, 0.35);
+}
+.page-article__video--muted .page-article__video-icon-volume {
+  display: none;
+}
+.page-article__video--muted .page-article__video-icon-muted {
+  display: block;
+}
+.page-article__video--fullscreen video, .page-article__video:fullscreen video, .page-article__video:-webkit-full-screen video {
+  object-fit: contain;
+}
+.page-article__video--playing video {
+  cursor: pointer;
+}
+.page-article__video--playing .page-article__video-play {
+  display: none;
+}
+.page-article__video--playing .page-article__video-toggle-play {
+  display: none;
+}
+.page-article__video--playing .page-article__video-toggle-pause {
+  display: block;
+}
+.page-article__branch {
+  display: none;
+}
+
 .modal {
   position: fixed;
   z-index: 199;
@@ -4793,6 +5007,12 @@ body {
 @media screen and (min-width: 768px) {
   .container {
     max-width: 720px;
+  }
+  .page-article__img {
+    aspect-ratio: 1.89;
+  }
+  .page-article__video {
+    aspect-ratio: 1.89;
   }
   .page-help__row {
     grid-template-columns: 1fr 1fr;
@@ -5664,6 +5884,64 @@ body {
   }
   .more {
     font-size: 18px;
+  }
+  .page-article {
+    padding: 70px 20px 100px;
+    position: relative;
+  }
+  .page-article__branch {
+    display: block;
+    position: absolute;
+    z-index: 1;
+  }
+  .page-article__branch--1 {
+    top: 10%;
+    left: 0;
+  }
+  .page-article__branch--2 {
+    top: 70%;
+    right: 0;
+  }
+  .page-article__container {
+    max-width: 1360px;
+    border-radius: 10px;
+    padding: 100px 140px;
+    position: relative;
+    z-index: 2;
+  }
+  .page-article__title {
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  .page-article__subtitle {
+    font-size: 24px;
+    margin-bottom: 80px;
+    text-align: center;
+  }
+  .page-article__content h5 {
+    font-size: 18px;
+  }
+  .page-article__content p {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+  .page-article__content ul {
+    padding-left: 30px;
+    margin-bottom: 15px;
+  }
+  .page-article__content ul li {
+    font-size: 18px;
+  }
+  .page-article__img {
+    margin-bottom: 50px;
+  }
+  .page-article__video {
+    margin-bottom: 50px;
+    margin-top: 50px;
+  }
+  .page-article__video-play {
+    width: 140px;
+    height: 140px;
   }
   .page-help {
     padding: 70px 20px 100px;
@@ -7252,6 +7530,9 @@ body {
 @media screen and (min-width: 1680px) {
   .container {
     max-width: 1640px;
+  }
+  .page-article__container {
+    max-width: 1360px;
   }
   .page-help__container {
     max-width: 1360px;
