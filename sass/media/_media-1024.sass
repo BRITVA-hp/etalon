@@ -41,6 +41,12 @@
     font-size: 16px
   // common
 
+  .page-reviews
+    &__main
+      &-row
+        grid-template-columns: 1fr
+        gap: 20px
+
   .thanks
     &__container
       flex-direction: row
@@ -201,11 +207,17 @@
       &-card
         flex-direction: row-reverse
         align-items: stretch
+        min-height: 300px
 
         &-img
-          width: 350px
-          min-width: 350px
+          width: 42%
           height: auto
+
+        &-content
+          width: 58%
+          display: flex
+          flex-direction: column
+          justify-content: center
 
   .services
     &__row
